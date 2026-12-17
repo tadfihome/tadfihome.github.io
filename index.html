@@ -65,6 +65,9 @@ a:focus-visible,video:focus-visible{outline:3px solid var(--gold-bright);outline
 .hero h1 .big{display:block;color:var(--gold-bright);font-size:1.4em;line-height:1.35;white-space:nowrap}
 .addr{color:#C7CFE2;font-size:17px;margin:10px 0 26px;display:flex;align-items:center;gap:8px}
 .addr svg{width:20px;height:20px;fill:var(--gold-bright);flex:none}
+.ready{display:inline-flex;align-items:center;gap:10px;border:1.5px solid var(--gold-bright);border-radius:14px;padding:9px 16px;font-family:var(--display);font-weight:700;font-size:clamp(17px,4.6vw,22px);line-height:1.5;margin:14px 0 2px}
+.ready svg{width:24px;height:24px;fill:var(--gold-bright);flex:none}
+.ready b{color:var(--gold-bright);font-weight:800}
 .videobox{border-radius:20px;overflow:hidden;border:1px solid var(--line-dark);background:#000;aspect-ratio:16/9}
 .videobox video{width:100%;height:100%;object-fit:cover}
 .vcap{font-size:13.5px;color:#8E9AB8;margin-top:8px}
@@ -81,6 +84,7 @@ a:focus-visible,video:focus-visible{outline:3px solid var(--gold-bright);outline
   <div>
     <span class="badge">فرصة سعر خاص بالإطلاق</span>
     <h1>300 م² أرض = <span class="big">حق شقتين</span></h1>
+    <p class="ready"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm-1.4 14.6L6 12l1.4-1.4 3.2 3.2 6-6L18 9.2l-7.4 7.4z"/></svg><span>تستلم الشقة <b class="num nw">جاهزة للسكن 100%</b></span></p>
     <p class="addr"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C8 2 5 5.1 5 9c0 5.3 7 13 7 13s7-7.7 7-13c0-3.9-3-7-7-7zm0 9.6A2.6 2.6 0 1 1 12 6.4a2.6 2.6 0 0 1 0 5.2z"/></svg>هاجي ماشلي 113/9 · أرناؤوط كوي / إسطنبول</p>
     <div class="stats">
       <div class="stat"><div class="v num">300 <small>م²</small></div><div class="l">المساحة الإجمالية للأرض</div></div>
@@ -91,6 +95,50 @@ a:focus-visible,video:focus-visible{outline:3px solid var(--gold-bright);outline
   <div>
     <div class="videobox"><video controls autoplay loop muted playsinline preload="auto" poster="poster3d.jpg"><source src="video3d.mp4" type="video/mp4"></video></div>
     <p class="vcap">جولة ثلاثية الأبعاد حول المشروع · 30 ثانية</p>
+  </div>
+</div></section>
+
+<style>
+.mapf{display:block;cursor:zoom-in}
+.mapf img{width:100%}
+.zoomhint{font-size:13.5px;color:var(--muted);margin-top:8px;text-align:center}
+.zoomh{font-family:var(--display);font-weight:700;font-size:18px;margin:22px 0 10px}
+.nw{white-space:nowrap}
+.mkey{display:flex;flex-wrap:wrap;gap:8px 22px;margin:18px 0 12px;font-weight:600;font-size:15px}
+.mkey span{display:flex;align-items:center;gap:8px}
+.mkey i{width:34px;height:6px;border-radius:4px;display:block}
+.mleg{list-style:none;display:grid;gap:10px}
+.mleg li{background:var(--card);border-radius:16px;padding:12px 16px;display:grid;grid-template-columns:auto 1fr;gap:0 14px;align-items:center;box-shadow:0 10px 24px -20px rgba(15,28,54,.5)}
+.mleg li i{font-style:normal;width:40px;height:40px;border-radius:50%;color:#fff;font-weight:700;font-size:20px;display:flex;align-items:center;justify-content:center;grid-row:span 2;border:2.5px solid var(--navy)}
+.mleg li b{font-family:var(--display);font-weight:800;font-size:17.5px;line-height:1.5}
+.mleg li span{font-size:15px;color:var(--muted);line-height:1.5}
+.mleg li.me{background:var(--navy)}.mleg li.me b{color:var(--gold-bright)}.mleg li.me span{color:#DCE2F0}.mleg li.me i{color:var(--navy);border-color:#fff}
+.mnote{font-size:13px;color:var(--muted);margin-top:12px}
+@media (min-width:860px){#yenisehir .cols{align-items:start}}
+</style>
+<section id="yenisehir"><div class="wrap">
+  <div class="eyebrow">الموقع على الخريطة</div>
+  <h2>الأرض داخل يني شهير</h2>
+  <p class="lead" style="margin-bottom:22px">داخل حدود يني شهير، قرب قناة إسطنبول ومطار إسطنبول، وحولها المشاريع السكنية الكبرى.</p>
+  <div class="cols">
+    <div>
+      <a class="frame mapf" href="map-yenisehir.jpg" target="_blank" rel="noopener"><img src="map-yenisehir.jpg" alt="خريطة تبيّن حدود يني شهير وقناة إسطنبول ومطار إسطنبول وموقع الأرض والمشاريع السكنية، مع مضيق البوسفور وبحر مرمرة" width="1840" height="1489"></a>
+      <p class="zoomhint">اضغط على الخريطة لتكبيرها</p>
+      <h3 class="zoomh">تكبير منطقة يني شهير</h3>
+      <a class="frame mapf" href="map-zoom.jpg" target="_blank" rel="noopener"><img src="map-zoom.jpg" alt="تكبير منطقة يني شهير: الإطار الأحمر لحدودها، وداخلها الأرض والمشاريع السكنية وقناة إسطنبول، وفوقها المطار" width="1380" height="2013"></a>
+    </div>
+    <div>
+      <div class="mkey"><span><i style="background:#E2061B"></i>حدود يني شهير</span><span><i style="background:#E08A1E"></i>المترو</span></div>
+      <ol class="mleg">
+        <li><i style="background:#0F1D36;border-color:#D8B45A">1</i><b>مطار إسطنبول الدولي</b><span class="num">على بُعد 11,6 كم من الأرض</span></li>
+        <li class="me"><i style="background:#D9AE3F">2</i><b class="num">الأرض · هاجي ماشلي 113/9</b><span>داخل حدود يني شهير</span></li>
+        <li><i style="background:#D4506A">3</i><b>توكي <bdi dir="ltr">TOKİ</bdi></b><span class="num">100.000 وحدة سكنية · المرحلة الأولى 16.000 وحدة</span></li>
+        <li><i style="background:#E88A2A">4</i><b>الخطوط الجوية التركية + إملاك كونوت</b><span class="num">المرحلة الأولى 14.000 وحدة سكنية، تنتهي في 2026</span></li>
+        <li><i style="background:#3E9A63">5</i><b>توكي + إملاك كونوت والشركات الخاصة</b><span class="num">36.242 وحدة سكنية</span></li>
+        <li><i style="background:#1F7FD6">6</i><b>قناة إسطنبول</b><span class="num">على بُعد نحو 3 كم من الأرض</span></li>
+      </ol>
+      <p class="mnote">خريطة توضيحية · المسافة إلى المطار تقريبية بخط مستقيم</p>
+    </div>
   </div>
 </div></section>
 
@@ -151,7 +199,7 @@ a:focus-visible,video:focus-visible{outline:3px solid var(--gold-bright);outline
   <div>
     <h2>النتيجة</h2>
     <div class="two"><span class="d num">2</span><div><div class="w">شقتان</div><div class="w2">من نوع <bdi dir="ltr">2+1</bdi></div></div></div>
-    <p class="lead">شقتان <bdi dir="ltr">2+1</bdi>، كل واحدة بحوالي 80 م² إجمالي</p>
+    <p class="lead">شقتان <bdi dir="ltr">2+1</bdi>، كل واحدة بحوالي 80 م² إجمالي. تستلمها <b class="num nw">جاهزة للسكن 100%</b>: تستلم المفتاح وتسكن مباشرة.</p>
     <div class="apts">
       <div class="apt"><div class="k">الشقة 1</div><div class="v num"><bdi dir="ltr">2+1</bdi> · ≈ 80 م² إجمالي</div></div>
       <div class="apt"><div class="k">الشقة 2</div><div class="v num"><bdi dir="ltr">2+1</bdi> · ≈ 80 م² إجمالي</div></div>
@@ -174,9 +222,10 @@ a:focus-visible,video:focus-visible{outline:3px solid var(--gold-bright);outline
 <section id="options" class="dark"><div class="wrap">
   <div class="eyebrow">خياران</div>
   <h2>شقتان أو شقة واحدة</h2>
+  <p style="color:#DCE2F0;font-size:18px;margin:-6px 0 18px">في الخيارين تستلم الشقة <b class="num nw" style="color:var(--gold-bright)">جاهزة للسكن 100%</b>.</p>
   <div class="opts">
-    <div class="opt g"><div class="k">الخيار الأول</div><div class="q">إذا تحمّل المستثمر تكلفة البناء</div><div class="b">شقتان</div><div class="d">تكون الشقتان للمستثمر.</div></div>
-    <div class="opt o"><div class="k">الخيار الثاني</div><div class="q">إذا أُعطيت الأرض مقابل حصة من البناء</div><div class="b">شقة واحدة</div><div class="d">تبقى للمستثمر شقة واحدة تقديرياً دون دفع تكلفة البناء.</div></div>
+    <div class="opt g"><div class="k">الخيار الأول</div><div class="q">إذا تحمّل المستثمر تكلفة البناء</div><div class="b">شقتان</div><div class="d num">تكون الشقتان للمستثمر، <span class="nw">جاهزتين للسكن 100%.</span></div></div>
+    <div class="opt o"><div class="k">الخيار الثاني</div><div class="q">إذا أُعطيت الأرض مقابل حصة من البناء</div><div class="b">شقة واحدة</div><div class="d num">تبقى للمستثمر شقة واحدة تقديرياً دون دفع تكلفة البناء، <span class="nw">جاهزة للسكن 100%.</span></div></div>
   </div>
 </div></section>
 
@@ -223,7 +272,7 @@ a:focus-visible,video:focus-visible{outline:3px solid var(--gold-bright);outline
   <div class="sumprice num">64.160 دولار</div>
   <div class="c3">
     <div class="c"><div class="t num">300 م² إجمالي</div><div class="x num">أرض 300 م² إجمالي مقابل 64.160 دولار</div></div>
-    <div class="c"><div class="t">حق شقتين</div><div class="x">حق شقتين، أو شقة واحدة مقابل حصة من البناء</div></div>
+    <div class="c"><div class="t">حق شقتين</div><div class="x num">حق شقتين، أو شقة واحدة مقابل حصة من البناء. <span class="nw">تستلمها جاهزة للسكن 100%.</span></div></div>
     <div class="c acc"><div class="t">لفترة محدودة</div><div class="x">سعر الإطلاق سارٍ لفترة محدودة</div></div>
   </div>
 </div></section>
