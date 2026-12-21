@@ -1,317 +1,1066 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ar" dir="rtl">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>عرض Yeni şehir</title>
-<meta property="og:title" content="عرض Yeni şehir">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="TADFI HOME">
-<meta property="og:url" content="https://tadfihome.github.io/">
-<meta property="og:image" content="https://tadfihome.github.io/og.jpg">
-<meta property="og:image:type" content="image/jpeg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="claude:search" content="صفحة عرض من TADFI HOME لأرض مساحتها 300 م² في هاجي ماشلي 113/9 بأرناؤوط كوي في إسطنبول، تعطي حق شقتين. تعرض جولة فيديو ثلاثية الأبعاد حول المشروع، وموقع الأرض بجوار مشاريع الفلل، وخياري الاستثمار، وسعر الإطلاق بالدولار، ومعلومات الاتصال في آخرها. صفحة عقارية بالعربية بألوان كحلية وذهبية، مصممة للهاتف. Real estate landing page, land investment Istanbul.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Noto+Kufi+Arabic:wght@600;700;800&display=swap" rel="stylesheet">
-<style>
-/* layout: one column on phones, two columns from 860px; navy bands alternate with paper bands */
-:root{--navy:#0F1C36;--navy-2:#1A2B52;--ink:#141B2D;--muted:#5F6573;--paper:#F7F3EC;--card:#FFFFFF;--gold:#9A6B07;--gold-bright:#E6BC4A;--line:#E3DACA;--line-dark:#2B3C66;
---display:"Noto Kufi Arabic","IBM Plex Sans Arabic",Tahoma,sans-serif;--body:"IBM Plex Sans Arabic",Tahoma,"Segoe UI",sans-serif;color-scheme:light}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:var(--body);background:var(--paper);color:var(--ink);line-height:1.7;font-size:17px;-webkit-text-size-adjust:100%}
-img,video{max-width:100%;height:auto;display:block}
-h1,h2,h3{font-family:var(--display);font-weight:800;line-height:1.35;text-wrap:balance}
-.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
-section{padding:56px 0}
-.dark{background:var(--navy);color:#fff}
-.eyebrow{font-weight:600;font-size:15px;color:var(--gold);display:flex;align-items:center;gap:10px;margin-bottom:8px}
-.eyebrow::before{content:"";width:28px;height:3px;border-radius:2px;background:currentColor}
-.dark .eyebrow{color:var(--gold-bright)}
-h2{font-size:clamp(30px,6vw,52px);margin-bottom:16px}
-.lead{color:#3E4352;font-size:18px;max-width:62ch}
-.num{font-variant-numeric:tabular-nums}
-.frame{border-radius:20px;overflow:hidden;background:#fff;border:6px solid #fff;box-shadow:0 18px 40px -22px rgba(15,28,54,.45)}
-.cols{display:grid;gap:28px}
-@media (min-width:860px){.cols{grid-template-columns:1fr 1fr;gap:48px;align-items:center}section{padding:84px 0}}
-a:focus-visible,video:focus-visible{outline:3px solid var(--gold-bright);outline-offset:3px}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>أرض في يني شهير، إسطنبول | TADFI HOME</title>
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#0c2031">
+  <meta property="og:title" content="عرض Yeni şehir">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TADFI HOME">
+  <meta property="og:url" content="https://tadfihome.github.io/">
+  <meta property="og:image" content="https://tadfihome.github.io/og.jpg">
+  <meta property="og:image:alt" content="تصوّر ثلاثي الأبعاد للمشروع السكني">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="./emblem.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700&amp;family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&amp;family=Manrope:wght@500;600;700&amp;display=swap">
+  <style>
+:root {
+  --navy:#0c2031; --deep:#091b2a; --blue:#122d42; --ink:#112a3b; --paper:#faf8f3;
+  --fog:#f0eee7; --gold:#e3c99a; --sand:#f0dbb5; --bronze:#88642e;
+  --muted:#51616a; --hair:#d6d3c9; --soft:#bfccd4; --nightline:#ffffff29;
+  --text:"IBM Plex Sans Arabic",Tahoma,"Segoe UI",Arial,sans-serif;
+  --display:"Alexandria",var(--text); --number:"Manrope","Segoe UI",Arial,sans-serif;
+  --margin:clamp(22px,5.5vw,112px); --gap:clamp(46px,6vw,106px);
+  color-scheme:light; scroll-behavior:smooth; scroll-padding-block:16px 90px;
+  -webkit-text-size-adjust:100%;
+}
+* { box-sizing:border-box }
+body,h1,h2,h3,p,figure,ul,dl,dd,button,dialog { margin:0; padding:0 }
+body { font:400 18px/1.75 var(--text); color:var(--ink); background:var(--paper) }
+::selection { color:var(--navy); background:var(--gold) }
+:focus-visible { outline:3px solid #3999b8; outline-offset:4px }
+a { color:inherit; text-decoration:none }
+button,input { font:inherit; color:inherit; border:0; background:none; cursor:pointer; border-radius:0 }
+button,a,input { -webkit-tap-highlight-color:transparent; touch-action:manipulation }
+button:disabled { cursor:default; opacity:.42 }
+a,button { transition:color .25s,background-color .25s,border-color .25s,opacity .25s }
+img,video { display:block; max-width:100%; height:auto }
+.ico { display:inline-block; width:1.28em; height:1.28em; flex:none; stroke:currentColor; fill:none; stroke-width:1.7; stroke-linejoin:round; stroke-linecap:round; vertical-align:middle }
+.down { transform:rotate(-90deg) }
+.up { transform:rotate(90deg) }
+.right { transform:rotate(180deg) }
+.defs { position:absolute; pointer-events:none }
+.sr,.skip:not(:focus) { position:absolute; height:1px; width:1px; padding:0; overflow:hidden; clip-path:inset(50%); white-space:nowrap }
+.skip:focus { position:fixed; z-index:50; top:15px; right:15px; padding:10px 18px; background:white }
+[hidden],.js-only,.mobile-link,.ready .original-zoom { display:none!important }
+.ready .js-only { display:flex!important }
+.digits { font-family:var(--number); font-weight:600; direction:ltr; font-variant-numeric:tabular-nums; letter-spacing:-.035em; line-height:1.18 }
+h1,h2,h3 { font-family:var(--display); font-weight:600; line-height:1.47; text-wrap:balance }
+h2 { font-size:clamp(32px,3.15vw,48px) }
+h3 { font-size:clamp(28px,2.7vw,42px) }
+.dark { color:#fffaf1; background-color:var(--navy); --muted:var(--soft); --bronze:var(--gold); --hair:var(--nightline) }
+.wrap { width:min(1376px,100% - 2 * var(--margin)); margin-inline:auto }
+.band { padding-block:clamp(78px,7.4vw,118px) }
+.duo { display:grid; grid-template-columns:1fr 1.12fr; gap:var(--gap); align-items:center }
+.duo>*,.geo>*,.intro>* { min-width:0 }
+.eyeline { display:flex; align-items:center; gap:13px; font-size:16px; font-weight:600; color:var(--bronze); margin-bottom:13px }
+.eyeline::before { content:""; display:inline-block; width:34px; height:1px; background:currentColor }
+.intro-text,.reach p { font-size:clamp(18px,1.5vw,22px); line-height:1.9; margin-top:13px; color:var(--muted); text-wrap:pretty }
+.annotation { margin-top:19px; color:var(--muted); font-size:15px; line-height:1.8 }
+.btn,.ink-link,.top-wa,.image-link { display:inline-flex; align-items:center; justify-content:center; gap:12px; font-weight:600; white-space:nowrap }
+.btn { padding:0 27px; min-height:54px; background:var(--gold); color:var(--deep); font:600 16px/1.7 var(--display); border-radius:5px }
+.btn:hover { background:var(--sand) }
+.btn .ico { width:23px; height:23px; stroke-width:1.8 }
+.btn .down { margin-right:13px; transition:transform .25s }
+.btn:hover .down { transform:translateY(3px) rotate(-90deg) }
+.ink-link { color:var(--bronze); font-size:17px; justify-self:start }
+.ink-link .ico { transition:translate .25s }
+.ink-link:hover .ico { translate:-5px }
+.ink-link:hover,.image-link:hover { color:var(--ink) }
+
+/* A fine perspective drawing sits behind the outer edges of the cover. */
+.cover,footer { position:relative; isolation:isolate; overflow:clip; background-image:radial-gradient(ellipse at 85% 12%,#19354977,transparent 62%),linear-gradient(100deg,#0a1b2a 0%,#0e2436 100%) }
+.cover::before,footer::before { content:""; position:absolute; inset:0; z-index:-1; pointer-events:none; background:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNjAwIDkyMCIgd2lkdGg9IjE2MDAiIGhlaWdodD0iOTIwIiBmaWxsPSJub25lIiBzdHJva2U9IiNjZmJjOTUiIHN0cm9rZS13aWR0aD0iLjg1Ij4KICA8ZGVmcz4KICAgIDxwYXRoIGlkPSJmbG9vciIgZD0iTS03MCA3NzAgMTMyIDY5NiAzODggODM3Vjg3N0wxMzIgNzM5IC03MCA4MTNaIE0xMzIgNjk2VjczOU0xNzAgNzE3Vjc1OU0yMDggNzM4Vjc4ME0yNDYgNzU5VjgwME0yODQgNzgwVjgyMU0zMjIgODAxVjg0MU0zNjAgODIyVjg2Mk03NSA3MTdWNzYwTTE4IDczOFY3ODEiLz4KICAgIDxnIGlkPSJjb3JuZXIiPgogICAgICA8cGF0aCBkPSJNLTEwOSA4MDAgMTMyIDcxMCAzOTAgODUyVjExMTBNMTMyIDY4MlYxMTEwTS0xNTAgNzgwIDMwMiA2MTRNMTggNjMwIDU2OCA5MzIiLz4KICAgICAgPHVzZSBocmVmPSIjZmxvb3IiLz48dXNlIGhyZWY9IiNmbG9vciIgeT0iNTkiLz48dXNlIGhyZWY9IiNmbG9vciIgeT0iMTE4Ii8+PHVzZSBocmVmPSIjZmxvb3IiIHk9IjE3NyIvPjx1c2UgaHJlZj0iI2Zsb29yIiB5PSIyMzYiLz4KICAgIDwvZz4KICA8L2RlZnM+CiAgPGcgb3BhY2l0eT0iLjE0NSIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTY0NCA5NjcpIHNjYWxlKC0xIC0xKSI+PHVzZSBocmVmPSIjY29ybmVyIi8+PC9nPgogIDxnIG9wYWNpdHk9Ii4xMCIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoLTk1IDg2KSI+PHVzZSBocmVmPSIjY29ybmVyIi8+PC9nPgogIDxwYXRoIG9wYWNpdHk9Ii4xMSIgZD0iTTE0ODUgNThWODUzTTE1NzYgMTMzIDEwNTkgLTE1MU0xMTYgLTU2Vjc0Nk0zMDAgNjEyIC0xNTAgNzc3Ii8+Cjwvc3ZnPgo=") right center/cover no-repeat }
+.mast,.head-actions,nav,.logo,.address,.deal,.reach,.end,.contacts,.dock .wrap { display:flex; align-items:center }
+.mast { height:94px; justify-content:space-between; border-bottom:1px solid var(--nightline); position:relative; z-index:5 }
+.logo { gap:10px; flex-shrink:0; width:fit-content }
+.logo img { filter:brightness(0) saturate(100%) invert(87%) sepia(23%) saturate(507%) hue-rotate(355deg) brightness(96%) }
+.logo img:first-child { height:44px; width:auto }
+.logo img:last-child { width:129px; height:auto }
+nav { gap:clamp(20px,3vw,53px); font-weight:500; font-size:16px; color:#edf1f4 }
+nav a { padding-block:12px }
+nav a:hover,.contacts a:hover { color:var(--gold) }
+.top-wa { font-size:17px; color:var(--gold); border:1px solid #e3c99a80; padding:7px 21px; border-radius:5px; gap:9px }
+.top-wa:hover { border-color:var(--gold); background:#e3c99a10 }
+.ready .menu.js-only { display:none!important }
+.intro { display:grid; grid-template-columns:minmax(0, .88fr) minmax(0,1.25fr); column-gap:clamp(36px,5vw,88px); align-items:center; padding-top:clamp(55px,5.2vw,95px) }
+.address { width:fit-content; color:var(--gold); font-size:clamp(15px,1.23vw,18px); gap:11px; margin-bottom:18px; font-weight:500 }
+.address i { width:3px; height:3px; border-radius:50%; background:currentColor }
+.address .ico { width:18px; margin-left:-4px }
+h1 { font-size:clamp(36px,3.95vw,63px); line-height:1.42 }
+h1 em { color:var(--gold); font-style:normal; font-size:1.09em }
+.story p { max-width:46ch; color:#d2dce2; margin-top:18px; font-size:clamp(18px,1.48vw,23px); line-height:1.8; text-wrap:pretty }
+.story p strong { white-space:nowrap; color:white; font-weight:600 }
+.deal { gap:clamp(24px,2.8vw,52px); margin-top:32px }
+.ask-price { padding-right:clamp(22px,2.8vw,50px); border-right:1px solid var(--nightline); line-height:1.45 }
+.ask-price span,.dock-price span { display:block; color:var(--soft); font-size:14px }
+.ask-price strong { white-space:nowrap; font-weight:600; font-size:20px }
+.ask-price .digits { font-size:1.4em; margin-left:3px }
+.ask-price:hover strong { color:var(--gold) }
+.film { position:relative; padding-top:8px; align-self:center }
+.screen { position:relative; isolation:isolate; width:100%; background:var(--deep); aspect-ratio:16/9 }
+.screen::before,.screen::after { content:""; position:absolute; pointer-events:none; width:49px; height:43px; border-color:#e3c99a9e; border-style:solid; z-index:1 }
+.screen::before { top:-9px; left:-9px; border-width:1px 0 0 1px }
+.screen::after { bottom:-9px; right:-9px; border-width:0 1px 1px 0 }
+video { width:100%; height:100%; object-fit:contain; cursor:pointer; border-radius:2px }
+.ready .play-cover { align-items:center; justify-content:center; position:absolute; width:64px; height:64px; border:1px solid #ffffff9c; inset:0; margin:auto; background:#091b2aba; border-radius:50%; z-index:2; color:white }
+.play-cover .ico { margin-left:4px }
+.ready .playing .play-cover { opacity:0; pointer-events:none }
+.player { display:flex; align-items:center; gap:14px; margin-top:17px; font-size:15px; font-weight:500; color:var(--soft); white-space:nowrap }
+.player button { justify-content:center; align-items:center; color:var(--gold); width:44px; height:44px; flex:none }
+.player .toggle { margin-right:-8px }
+.player .toggle .ico { border:1px solid #e3c99a80; border-radius:50%; height:31px; width:31px; padding:7px }
+.player .expand { margin-left:-10px }
+.player button:hover,.play-cover:hover { color:white }
+.timer { font:500 13px var(--number); color:#aabac7; font-variant-numeric:tabular-nums }
+.timer time { color:white }
+.timeline { appearance:none; -webkit-appearance:none; height:36px; min-width:0; flex:1; margin:0; --track:0%; background:linear-gradient(90deg,var(--gold) var(--track),#ffffff38 var(--track)) center / 100% 2px no-repeat }
+.timeline::-webkit-slider-thumb { -webkit-appearance:none; appearance:none; background:var(--gold); border-radius:50%; width:8px; height:8px }
+.timeline::-moz-range-thumb { background:var(--gold); border-radius:50%; width:8px; height:8px; border:none }
+.fallback { display:block; color:var(--gold); text-decoration:underline }
+.numbers { grid-column:1/-1; display:grid; grid-template-columns:repeat(4,1fr); border-top:1px solid var(--nightline); margin-top:clamp(52px,5vw,88px); padding-block:38px 43px }
+.numbers div { display:flex; flex-direction:column-reverse; justify-content:center; line-height:1.45; gap:6px; position:relative; padding-right:clamp(66px,5vw,90px) }
+.numbers div+div { border-right:1px solid var(--nightline); padding-right:clamp(95px,8vw,134px) }
+.numbers dt { color:var(--soft); font-weight:500; font-size:clamp(15px,1.15vw,17px) }
+.numbers .ico { position:absolute; right:0; width:38px; height:38px; color:var(--gold); top:50%; transform:translateY(-50%); stroke-width:1.25 }
+.numbers div+div .ico { right:clamp(28px,3vw,54px) }
+.numbers dd { font:500 22px/1.4 var(--display); min-height:39px }
+.numbers .digits { font-size:1.5em; margin-left:3px }
+.numbers div:last-child dd { font-size:28px }
+
+/* Alternatives */
+.options .heading { text-align:center }
+.options .eyeline { justify-content:center }
+.options .eyeline::after { content:""; width:34px; height:1px; background:currentColor }
+.choices { display:grid; grid-template-columns:1fr 1fr; margin-top:54px; border-block:1px solid var(--hair) }
+.choices article { position:relative; padding:44px 0 45px var(--gap); display:grid; grid-template-rows:auto auto 1fr auto; align-content:start }
+.choices article+article { border-right:1px solid var(--hair); padding-inline:var(--gap) 0 }
+.condition { font-size:18px; color:var(--bronze); font-weight:600 }
+.choices h3 { margin-top:9px }
+.units { position:absolute; width:clamp(92px,8.5vw,124px); top:38px; left:var(--gap); color:#977849 }
+article+article .units { left:0 }
+.choices p { font-size:clamp(17px,1.3vw,21px); color:var(--muted); line-height:1.9; margin:18px 0 25px; text-wrap:pretty }
+
+/* Location */
+.location { background:var(--fog) }
+.geo { display:grid; align-items:center; grid-template-columns:minmax(0,.84fr) minmax(0,1.25fr); gap:23px var(--gap) }
+.geo .heading { align-self:end }
+.places { align-self:start; border-bottom:1px solid var(--hair) }
+.place { border-top:1px solid var(--hair) }
+.place button { display:flex; align-items:center; gap:9px; width:100%; font-size:clamp(16px,1.3vw,19px); font-weight:600; line-height:1.5; text-align:right; min-height:56px; padding-block:10px }
+.place button>span { display:grid; place-items:center; border:1px solid #b9b9b0; width:28px; height:28px; border-radius:50%; font:600 13px var(--number); flex-shrink:0; margin-left:5px }
+.place button[aria-pressed="true"],.place button:hover { color:var(--bronze) }
+.place button[aria-pressed="true"]>span { background:var(--navy); color:var(--gold); border-color:var(--navy) }
+.ready .place button::after { content:""; width:7px; height:7px; border:solid currentColor; border-width:0 0 1.6px 1.6px; margin-inline:auto 4px; transform:rotate(45deg); transition:transform .25s; flex:none }
+.ready .place button[aria-pressed="true"]::after { transform:rotate(-45deg) }
+.place p { font-size:16px; line-height:1.65; color:var(--muted); padding:0 42px 15px 8px }
+.ready .place button[aria-pressed="false"]+p { display:none }
+.map-shell { grid-area:1 / 2 / 3 / 3; align-self:stretch; display:flex; flex-direction:column }
+.chart { position:relative; isolation:isolate; overflow:hidden; border-radius:4px; width:100%; min-height:500px; flex:1; background:#e3e4da; direction:ltr }
+.viewport { position:absolute; inset:0; overflow:hidden; -webkit-user-select:none; user-select:none; touch-action:pan-y pinch-zoom }
+.viewport:focus-visible { outline-offset:-3px }
+.ready .viewport { cursor:grab }
+.viewport.active { cursor:grabbing; touch-action:none }
+.viewport.zoomed { touch-action:none }
+.surface { width:100%; height:100%; pointer-events:none }
+.surface img { width:100%; height:100%; max-width:none; object-fit:cover; object-position:left center }
+.ready .surface { position:absolute; top:0; left:0; transform-origin:0 0 }
+.ready .surface img { object-fit:fill }
+.pins { position:absolute; inset:0; pointer-events:none }
+.pin { position:absolute; left:0; top:0; width:44px; height:44px; margin:-22px; display:grid; place-items:center; pointer-events:auto; color:white; outline-offset:0 }
+.pin span { border:1.5px solid white; border-radius:50%; background:var(--ink); display:grid; place-items:center; height:29px; width:29px; font:600 14px var(--number); transition:background .2s,color .2s }
+.pin[aria-pressed="true"],.pin:hover,.pin:focus-visible { z-index:3 }
+.pin[aria-pressed="true"] span,.pin:hover span { background:#f0cc8f; color:var(--deep); border:2px solid var(--deep); outline:6px solid #ac82313d }
+.pin[data-key="site"] { z-index:2; margin-top:-38px }
+.pin[data-key="site"] span { width:34px; height:34px; background:var(--gold); border:1.5px solid var(--navy); color:var(--navy); transform:rotate(-45deg); border-bottom-left-radius:2px }
+.pin[data-key="site"] .ico { width:21px; height:21px; transform:rotate(45deg); stroke-width:1.9 }
+.pin em { position:absolute; color:#fff; pointer-events:none; font:500 14px/1.55 var(--text); padding:5px 11px; background:var(--navy); border-radius:3px; direction:rtl; white-space:nowrap; bottom:calc(100% + 6px); opacity:0; transition:opacity .22s }
+.pin[aria-pressed="true"] em,.pin:hover em,.pin:focus-visible em { opacity:1 }
+.pin.flip em { bottom:auto; top:calc(100% + 6px) }
+.pin.side em { bottom:auto; left:calc(100% + 4px); margin-left:0!important }
+.pin.side.reverse em { left:auto; right:calc(100% + 4px) }
+.map-detail { display:none }
+@media (max-width:790px) {
+  .map-detail:not([hidden]) { display:block; color:var(--ink); font-size:15px; font-weight:500; line-height:1.65; padding-block:14px 10px; border-bottom:1px solid var(--hair) }
+  .ready .place p { display:none }
+}
+.layers,.zoom-tools { position:absolute; z-index:4; background:#fffef9f7; border-radius:4px; padding:4px; direction:rtl }
+.layers { right:18px; top:18px }
+.layers button { font-size:15px; line-height:1.45; font-weight:600; padding:8px 17px; border-radius:3px }
+.layers button[aria-pressed=true] { background:var(--navy); color:white }
+.layers button:not([aria-pressed=true]):hover,.zoom-tools button:hover:not(:disabled) { background:var(--fog) }
+.zoom-tools { flex-direction:column; bottom:18px; left:18px }
+.zoom-tools button { width:39px; height:39px; display:grid; place-items:center; font-size:16px }
+.zoom-tools button+button { border-top:1px solid var(--hair) }
+.north { position:absolute; top:22px; left:24px; display:grid; justify-items:center; color:#304754; font:600 12px/1.4 var(--number); pointer-events:none }
+.north svg { width:18px; margin-top:3px }
+.map-shell figcaption,.satkey { display:flex; align-items:center; gap:16px; flex-wrap:wrap; font-size:15px; color:var(--muted); padding-top:14px }
+.map-shell figcaption { justify-content:space-between }
+.image-link { font-size:15px; color:var(--bronze); gap:8px }
+.image-link .ico { width:17px; height:17px }
+
+/* Neighbourhood and architecture */
+.nearby .duo { grid-template-columns:1.06fr 1fr }
+.nearby figure { grid-area:1/1 }
+.villa-list,.specs { margin-top:31px; border-bottom:1px solid var(--hair) }
+.villa-list>div,.specs>div { border-top:1px solid var(--hair); padding:14px 0; display:grid; grid-template-columns:1fr auto; align-items:center; line-height:1.6; gap:2px 12px }
+.villa-list dt { font:600 17px/1.5 var(--number); text-align:right; direction:ltr }
+.villa-list dd:not(.distance) { grid-column:1; font-size:15px; color:var(--muted) }
+.distance { grid-area:1 / 2 / 3 / 3; font-size:19px; font-weight:600; color:var(--bronze); white-space:nowrap }
+.large-photo { display:block; position:relative; overflow:hidden; border-radius:4px; cursor:zoom-in }
+.large-photo img { width:100%; transition:transform .7s }
+@media (hover:hover) { .large-photo:hover img { transform:scale(1.025) } }
+.enlarge { position:absolute; bottom:18px; left:18px; display:grid; place-items:center; width:44px; height:44px; border-radius:50%; color:white; background:#091b2ace }
+.enlarge .ico { width:20px; height:20px }
+.satkey { gap:26px }
+.satkey span::before { content:""; display:inline-block; margin-left:9px; width:11px; height:11px; border-radius:50%; background:#438373 }
+.satkey span+span::before { background:#d0a554 }
+.project { background:linear-gradient(115deg,#0e2435,#0a1a29) }
+.specs { margin-top:37px }
+.specs>div { padding-block:18px }
+.specs dt { color:var(--soft) }
+.specs dd { color:var(--gold); font:500 clamp(17px,1.45vw,22px)/1.6 var(--display) }
+.project .annotation { font-size:15px; color:var(--soft) }
+.slide-tabs { gap:30px; margin-bottom:17px; border-bottom:1px solid var(--hair) }
+.slide-tabs button { font-weight:500; font-size:17px; color:var(--soft); padding:0 0 12px; min-height:44px; border-bottom:2px solid transparent; margin-bottom:-1px }
+.slide-tabs button:hover { color:white }
+.slide-tabs button[aria-pressed="true"] { color:var(--gold); border-color:var(--gold) }
+.visuals a { aspect-ratio:1.26 }
+.visuals a img { height:100%; object-fit:cover; object-position:center 58% }
+
+/* Offer and contact */
+.pricing h2 { font-size:clamp(25px,2.1vw,35px) }
+.pricing h2 span { font-size:.83em; color:var(--muted); white-space:nowrap; font-weight:400 }
+.price-line { font:500 clamp(27px,2.4vw,42px)/1.5 var(--display); margin-block:14px 17px; color:var(--bronze); white-space:nowrap }
+.price-line .digits { font-size:2.42em; color:var(--ink); margin-left:.065em; letter-spacing:-.055em }
+.saving { font-size:clamp(18px,1.55vw,23px); line-height:1.65; text-wrap:pretty }
+.saving strong { color:var(--bronze); white-space:nowrap }
+.pricing .annotation { max-width:55ch }
+table { width:100%; border-collapse:collapse; text-align:right; font-size:clamp(16px,1.45vw,21px) }
+tr { border-bottom:1px solid var(--hair) }
+th,td { padding:20px clamp(14px,1.7vw,30px); white-space:nowrap }
+th { font-weight:600 }
+thead th { font-size:.85em; color:var(--muted); font-weight:500 }
+thead th:not(:first-child),td { text-align:center }
+td { font:600 1em/1.5 var(--number); font-variant-numeric:tabular-nums }
+.offer-row { background:var(--navy); color:var(--gold) }
+.offer-row td { color:white }
+table+.annotation { padding-inline:8px }
+footer::before { transform:scaleX(-1); opacity:.9 }
+.reach { justify-content:space-between; gap:40px; padding-block:86px }
+.reach .btn { font-size:18px; padding:0 34px; min-height:62px; flex-shrink:0 }
+.end { min-height:113px; gap:50px; justify-content:space-between; border-top:1px solid var(--nightline) }
+.end .logo { transform:scale(.85); transform-origin:right }
+.contacts { flex-wrap:wrap; gap:40px; color:var(--soft); font:500 15px/1.7 var(--number) }
+.back { width:44px; height:44px; border-radius:100%; border:1px solid #ffffff59; display:grid; place-items:center; color:var(--gold) }
+.back:hover { border-color:var(--gold) }
+.dock { position:fixed; bottom:0; inset-inline:0; z-index:10; padding-block:10px calc(10px + env(safe-area-inset-bottom)); background:#0a1c2bf7; border-top:1px solid var(--nightline); transform:translateY(110%); transition:transform .32s; visibility:hidden }
+.dock.shown { transform:none; visibility:visible }
+.dock .wrap { justify-content:space-between; gap:14px }
+.dock .btn { min-height:46px; font-size:15px }
+.dock-price,.dock-price strong { display:flex; align-items:center; gap:9px; line-height:1.35 }
+.dock-price strong { font-size:19px; color:var(--gold); margin-right:12px; font-weight:600 }
+.dock-price span { font-size:16px }
+.dock-price .digits { font-size:23px }
+
+/* Image viewer */
+html:has(dialog[open]) { overflow:hidden }
+.viewer { position:fixed; inset:0; margin:auto; width:100%; max-width:100%; height:100%; height:100dvh; max-height:100%; border:none; background:#081725; padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom); overflow:hidden }
+.viewer[open] { display:grid; grid-template-rows:auto minmax(0,1fr) auto }
+.viewer::backdrop { background:#081725 }
+.viewer-bar,.slide-nav { display:flex; align-items:center; justify-content:space-between; gap:15px; padding:10px 3vw; text-align:center }
+.viewer-bar h2 { font-size:clamp(14px,1.5vw,20px); font-weight:500 }
+.viewer button { display:grid; place-items:center; width:44px; height:44px; flex:none; color:var(--gold) }
+.photo-canvas { direction:ltr; overflow:auto; overscroll-behavior:contain; display:flex; cursor:zoom-in }
+.photo-canvas img { width:100%; height:100%; object-fit:contain; flex:none; margin:auto }
+.photo-canvas.big { cursor:zoom-out }
+.photo-canvas.big img { width:auto; height:auto; max-width:none; min-width:145%; min-height:145% }
+.slide-nav { justify-content:center; gap:28px; font:500 14px var(--number); font-variant-numeric:tabular-nums }
+
+@media (max-width:1160px) {
+  :root { --margin:4.3vw; --gap:45px }
+  .mast { height:82px }
+  .logo img:first-child { height:37px }
+  .logo img:last-child { width:111px }
+  .intro { grid-template-columns:.92fr 1.1fr; column-gap:40px }
+  .deal { gap:23px }
+  .btn { padding-inline:21px }
+  .ask-price { padding-right:22px }
+  .numbers div { padding-right:49px }
+  .numbers div+div { padding-right:68px }
+  .numbers div+div .ico { right:22px }
+  .numbers .ico { width:30px; height:30px }
+  .numbers dt { font-size:14px }
+  .numbers dd { font-size:19px; min-height:34px }
+  .numbers div:last-child dd { font-size:24px }
+  .player { gap:10px }
+  .geo { grid-template-columns:minmax(0, .9fr) minmax(0,1.16fr) }
+  .nearby .duo { grid-template-columns:1fr 1fr }
+  .duo { grid-template-columns:.97fr 1fr }
+  .slide-tabs { gap:20px }
+}
+@media (max-width:960px) {
+  .mast { height:76px }
+  .head-actions { gap:18px }
+  .ready .menu.js-only { display:flex!important; width:44px; height:44px; margin-left:-9px; flex-direction:column; align-items:center; justify-content:center; gap:6px }
+  .menu span { display:block; width:24px; height:1.5px; background:var(--sand); transition:transform .25s }
+  .menu[aria-expanded=true] span:first-child { transform:translateY(3.75px) rotate(45deg) }
+  .menu[aria-expanded=true] span:last-child { transform:translateY(-3.75px) rotate(-45deg) }
+  .ready nav { display:none; position:absolute; top:100%; inset-inline:calc(-1 * var(--margin)); background:var(--deep); padding:12px var(--margin) 20px; border-bottom:1px solid #ddc7a66b }
+  .ready nav.open { display:grid; gap:0 }
+  .ready nav a { display:block; border-bottom:1px solid var(--nightline); padding:11px 0 }
+  .ready nav a:last-child { border:0 }
+  :root:not(.ready) nav { display:none }
+  .intro { grid-template-columns:1fr 1.15fr; gap:18px 32px; padding-top:45px }
+  .player { gap:7px; font-size:14px }
+  .address { margin-bottom:12px; font-size:14px }
+  .story p { font-size:17px; margin-top:12px }
+  .deal { gap:17px; margin-top:22px }
+  .deal .btn { font-size:14px; min-height:49px; padding-inline:17px }
+  .deal .down { margin-right:3px }
+  .ask-price { padding-right:17px }
+  .ask-price strong { font-size:17px }
+  .numbers { margin-top:24px; padding-block:29px }
+  .numbers div,.numbers div+div { padding-right:0; align-items:center }
+  .numbers .ico { display:none }
+  .numbers dt { font-size:14px }
+  .band { padding-block:70px }
+  .choices { margin-top:38px }
+  .choices article { padding-block:36px }
+  .units { top:34px; width:78px }
+  .end { gap:15px }
+  .contacts { gap:21px }
+  .geo,.duo,.nearby .duo { column-gap:32px; grid-template-columns:1fr 1fr }
+  .map-shell { align-self:center }
+  .chart { min-height:490px }
+  .pricing .duo { grid-template-columns:.95fr 1.1fr; gap:26px }
+  th,td { padding:17px 10px }
+  .price-line { font-size:24px }
+  .options .intro-text { max-width:50ch; margin-inline:auto }
+}
+@media (max-width:790px) {
+  :root { --margin:clamp(21px,5.6vw,42px); --gap:30px }
+  .wrap { width:min(100% - var(--margin) * 2,605px) }
+  .mast { width:calc(100% - var(--margin) * 2); height:73px }
+  .top-wa { font-size:15px; border:none; padding:5px 0; gap:7px }
+  .head-actions { gap:14px }
+  .intro,.duo,.nearby .duo,.pricing .duo,.geo { grid-template-columns:minmax(0,1fr); gap:30px }
+  .intro { padding-top:37px }
+  .story { margin:0 }
+  h1 { font-size:clamp(35px,7.7vw,49px); line-height:1.44 }
+  .address { font-size:15px; margin-bottom:15px }
+  .story p { font-size:19px; line-height:1.75; max-width:48ch }
+  .deal { margin-top:24px; gap:30px }
+  .deal .btn { font-size:16px; min-height:52px; padding-inline:23px }
+  .ask-price { padding-right:30px }
+  .ask-price strong { font-size:19px }
+  .film { padding-top:7px }
+  .player { margin-top:12px; font-size:15px; gap:11px }
+  .numbers { margin-top:-12px; padding-block:26px 33px }
+  .numbers div { gap:1px }
+  .numbers dt { font-size:13px; text-align:center }
+  .numbers dd { font-size:17px; min-height:30px }
+  .numbers div:last-child dd { font-size:21px }
+  .band { padding-block:60px }
+  h2 { font-size:clamp(27px,5.8vw,34px) }
+  .eyeline { margin-bottom:10px; font-size:15px }
+  .options .heading { text-align:right }
+  .options .eyeline { justify-content:start }
+  .options .eyeline::after { display:none }
+  .options .intro-text { margin-inline:0 }
+  .choices { grid-template-columns:1fr; border-bottom:none; margin-top:26px }
+  .choices article,.choices article+article { padding:28px 0 29px; border-right:0 }
+  .choices article+article { border-top:1px solid var(--hair); padding-bottom:0 }
+  .units { width:92px; left:0; top:25px }
+  .choices h3 { margin-top:6px }
+  .choices p { margin:12px 0 13px; line-height:1.82 }
+  .choices .ink-link { min-height:42px }
+  .condition { font-size:16px }
+  .map-shell,.nearby figure { grid-area:auto }
+  .geo { gap:22px }
+  .chart { min-height:0; flex:none; height:clamp(393px,107vw,515px) }
+  .geo .heading { min-height:0 }
+  .map-shell figcaption { padding-top:9px }
+  .map-shell figcaption,.image-link { font-size:14px }
+  .place button { font-size:17px }
+  .geo .places { margin-top:-3px }
+  .nearby .duo { gap:24px }
+  .villa-list,.specs { margin-top:23px }
+  .villa-list dt { font-size:16px }
+  .specs>div { padding-block:14px }
+  .nearby .annotation,.project .annotation { margin-top:14px }
+  .slide-tabs button { font-size:16px }
+  .pricing h2 { font-size:27px }
+  .price-line { font-size:clamp(24px,6.4vw,34px) }
+  th,td { padding:17px 12px }
+  .pricing .duo { gap:20px }
+  .pricing .annotation { margin-top:13px }
+  .reach { align-items:flex-start; flex-direction:column; gap:25px; padding:60px 0 44px }
+  .reach .btn { font-size:16px; min-height:54px }
+  .end { display:grid; grid-template-columns:1fr auto; padding:29px 0 calc(40px + env(safe-area-inset-bottom)); gap:20px }
+  .contacts { grid-column:1/-1; font-size:14px; gap:10px 29px }
+  .back { grid-area:1/2 }
+  .dock .wrap { justify-content:space-between }
+  .dock-price { flex-direction:column; align-items:flex-start; gap:0 }
+  .dock-price span { font-size:12px }
+  .dock-price strong { margin-right:0; font-size:16px; gap:5px }
+  .dock-price .digits { font-size:20px }
+  .dock .btn { font-size:14px; gap:8px; padding-inline:16px; min-height:45px }
+}
+@media (max-width:550px) {
+  .mast { height:66px }
+  .logo { gap:7px }
+  .logo img:first-child { height:33px }
+  .logo img:last-child { width:103px }
+  .top-wa { font-size:14px }
+  .top-wa .ico { width:20px; height:20px }
+  .intro { gap:25px; padding-top:28px }
+  .address { font-size:14px; gap:9px; margin-bottom:11px }
+  h1 { font-size:clamp(31px,8.75vw,43px) }
+  h1 em { font-size:1.1em }
+  .story p { font-size:17px; line-height:1.75; margin-top:12px }
+  .deal { gap:6vw; margin-top:21px }
+  .deal .btn { min-height:49px; padding-inline:5vw; font-size:14px; gap:11px }
+  .ask-price { padding-right:6vw }
+  .ask-price span { font-size:13px }
+  .ask-price strong { font-size:17px }
+  .player { gap:6px; margin-top:8px; font-size:13px }
+  .player .toggle { margin-inline-end:-4px }
+  .player .expand { margin-inline-start:-4px }
+  .timer { font-size:12px }
+  .screen::before,.screen::after { width:30px; height:28px }
+  .screen::before { inset:-6px auto auto -6px }
+  .screen::after { inset:auto -6px -6px auto }
+  .numbers { grid-template-columns:1fr 1fr; gap:20px 0; margin-top:-12px; padding:23px 0 30px }
+  .numbers div,.numbers div+div { align-items:flex-start; padding-right:42px }
+  .numbers div:nth-child(odd) { border:none }
+  .numbers div:nth-child(even) { padding-right:calc(4vw + 38px) }
+  .numbers div .ico { display:block; width:26px; height:26px }
+  .numbers div:nth-child(odd) .ico { right:1px }
+  .numbers div:nth-child(even) .ico { right:4vw }
+  .numbers dt { font-size:clamp(12px,3.25vw,14px); text-align:right }
+  .numbers dd { font-size:16px; min-height:29px }
+  .numbers div:last-child dd { font-size:20px }
+  .band { padding-block:48px }
+  .intro-text { font-size:17px; line-height:1.82 }
+  .layers { right:12px; top:12px }
+  .layers button { font-size:14px; padding-inline:13px }
+  .zoom-tools { left:10px; bottom:10px }
+  .north { top:16px; left:15px }
+  .pin em { font-size:13px; padding:5px 9px }
+  .villa-list dt { font-size:15px }
+  .distance { font-size:17px }
+  .specs dt { font-size:16px }
+  .specs dd { font-size:16px }
+  .project h2 br { display:none }
+  
+  .slide-tabs { gap:20px }
+  .slide-tabs button { font-size:15px }
+  .price-line { margin-block:9px 12px }
+  th,td { padding:16px 9px }
+  table { font-size:clamp(14px,3.85vw,17px) }
+  .reach .btn { width:100% }
+  .end .logo { transform:none }
+  .contacts { flex-direction:column; align-items:flex-start; font-size:15px }
+  .annotation { font-size:14px }
+}
+@media (max-width:375px) {
+  .player>span:first-of-type { font-size:0 }
+  .player>span:first-of-type::after { content:"جولة 3D"; font-size:13px }
+  :root { --margin:17px }
+  .deal { gap:4vw }
+  .deal .btn { font-size:13px; padding-inline:4vw }
+  .ask-price { padding-right:4vw }
+  .ask-price span { font-size:12px }
+  .ask-price strong { font-size:15px }
+  .deal .btn { gap:6px; padding-inline:12px }
+  .numbers div,.numbers div+div,.numbers div:nth-child(even) { padding-right:0; align-items:center }
+  .numbers div .ico { display:none }
+  .player { gap:4px; font-size:12px }
+  .timer { font-size:12px }
+  .mast .logo img:last-child { width:90px }
+  th,td { padding-inline:6px }
+  .map-shell figcaption,.image-link { font-size:13px }
+  .map-shell figcaption { gap:8px }
+  .dock .btn { font-size:12px; padding-inline:12px; gap:6px }
+  .dock .btn .ico { width:19px; height:19px }
+  .dock-price .digits { font-size:18px }
+  .project .slide-tabs { gap:12px }
+  .slide-tabs button { font-size:14px }
+}
+@media (prefers-reduced-motion:no-preference) {
+  .story,.film { animation:appear .75s cubic-bezier(.22,.75,.35,1) both }
+  .film { animation-delay:.1s }
+  .risen { animation:appear .7s cubic-bezier(.21,.68,.23,1) both }
+  .ready .place button[aria-pressed=true]+p,.visuals a:not([hidden]),nav.open { animation:appear .32s ease-out both }
+  @keyframes appear { from { opacity:0; transform:translateY(14px) } to { opacity:1; transform:translateY(0) } }
+}
+@media (prefers-reduced-motion:reduce) {
+  :root { scroll-behavior:auto }
+  *,*::before,*::after { animation:none!important; transition:none!important }
+}
+.ready .native .play-cover.js-only,.native .player { display:none!important }
+#headline {font-size:clamp(1.9rem,3.45vw,3.9rem);line-height:1.45;text-wrap:balance}
+#headline em {font-size:inherit}
+.story p {max-width:54ch}
+.band ul {list-style:disc;padding-inline-start:1.4em;margin-block:1em;line-height:1.9}
+.reference {display:block;margin-top:.9rem;text-decoration:underline;font-size:.9rem}
+.villa-table {margin-top:1.5rem;width:100%;border-collapse:collapse}
+.villa-table th,.villa-table td {text-align:start;padding:.7rem .3rem;border-bottom:1px solid var(--hair)}
+#watch-tour,.pricing .btn {margin-top:1em}
+.original-maps {gap:1.5rem;align-self:start;min-width:0}
+.original-maps figcaption {margin-bottom:.5rem}
+.original-maps img {display:block;width:100%;height:auto}
+@media (min-width:791px) {.geo:has(.original-maps) {grid-template-rows:auto 1fr}.geo:has(.original-maps) .heading {align-self:start}}
 </style>
 </head>
 <body>
+  <a class="skip" href="#offer">تخطَّ إلى العرض</a>
+  <svg xmlns="http://www.w3.org/2000/svg" class="defs" width="0" height="0" aria-hidden="true">
+    <symbol id="i-wa" viewBox="0 0 24 24">
+      <path d="M21.7 11.9a9.7 9.7 0 0 1-14.4 8.5L2 21.9l1.5-5.2a9.7 9.7 0 1 1 18.2-4.8Z"/>
+      <path fill="currentColor" stroke="none" d="M8.3 6.7c-.9 0-1.9 1.3-1.9 2.7 0 1.7 1.5 3.6 2.5 4.7 1.8 1.9 4.5 3.4 6.3 3.2 1.3-.1 2.5-1 2.5-2.4 0-.3-.2-.4-.5-.6l-2.5-1.2c-.3-.1-.5 0-.7.2l-1 1.2c-.2.2-.4.1-.7 0a8.1 8.1 0 0 1-3.2-2.9c-.2-.3-.1-.4.1-.6l.8-1c.1-.2.2-.4.1-.7l-.9-2.2c-.2-.4-.5-.4-.9-.4Z"/>
+    </symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 5.3-8 12-8 12S4 15.3 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></symbol>
+    <symbol id="i-left" viewBox="0 0 24 24"><path d="M21 12H3m7-7-7 7 7 7"/></symbol>
+    <symbol id="i-expand" viewBox="0 0 24 24"><path d="M3 9V3h6M15 3h6v6M3 15v6h6m6 0h6v-6"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M6 4v16l13-8Z" fill="currentColor" stroke-width="1.3"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24"><path d="M8 5v14M16 5v14" stroke-width="3.5"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+    <symbol id="i-minus" viewBox="0 0 24 24"><path d="M4 12h16"/></symbol>
+    <symbol id="i-center" viewBox="0 0 24 24"><circle cx="12" cy="12" r="7.5"/><circle cx="12" cy="12" r="2.5"/><path d="M12 1v3m0 16v3m-11-11h3m16 0h3"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+    <symbol id="i-lot" viewBox="0 0 36 36"><path d="m2 19 16-9 16 9-16 9zM2 24l16 9 16-9M2 14V6m32 8V6M18 5V2m0 21v-8" /></symbol>
+    <symbol id="i-plan" viewBox="0 0 36 36"><path d="M4 4h28v28H4zM4 17h10m6 0h4M17 4v7m0 12v9m10-15h5M10 4v6H4m28 16h-6v6"/></symbol>
+    <symbol id="i-meter" viewBox="0 0 36 36"><path d="M4 4v28h28v-8H12V4ZM4 10h4M4 16h3m-3 6h4m2 10v-4m6 4v-3m6 3v-4m6 4v-3M18 18 31 5M22 5h9v9"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 36 36"><path d="M4 7h28v24H4ZM4 14h28M11 3v8M25 3v8M11 20h2m4 0h2m4 0h2m-14 5h2m4 0h2"/></symbol>
+    <symbol id="i-unit" viewBox="0 0 92 76">
+      <g fill="#faf8f3" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round">
+        <path d="m4 25 39-21 45 23-40 23z" fill="#f5eee0"/>
+        <path d="m4 25 44 25v21L4 46z"/>
+        <path d="m48 50 40-23v21L48 71z" fill="#ede2ca"/>
+        <path d="m4 31 44 25 40-23M4 41l44 25 40-23M14 37v10m10-4v10m11-4v10m26-11v10m13-18v11M24 14l44 24M27 38l20-12" fill="none"/>
+      </g>
+    </symbol>
+  </svg>
+<main id="offer">
+  <div class="cover dark" id="top">
+    <header class="wrap mast">
+      <a class="logo" href="#top" aria-label="تادفي هوم، بداية العرض">
+        <img src="./emblem.png" alt="" width="300" height="298"><img src="./wordmark.png" alt="TADFI HOME" width="420" height="54">
+      </a>
+      <nav id="navigation" aria-label="أقسام العرض">
+        <a href="#options">خيارا البناء</a>
+        <a href="#location">الموقع</a>
+        <a href="#nearby">الجوار</a>
+        <a href="#project">المشروع</a>
+        <a href="#price">الأسعار</a>
+        <a class="mobile-link" href="#contact">التواصل</a>
+      </nav>
+      <div class="head-actions">
+        <a class="top-wa" data-wa href="https://wa.me/905538866899" target="_blank" rel="noopener">
+          <svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg>واتساب
+        </a>
+        <button class="menu js-only" type="button" aria-expanded="false" aria-controls="navigation" aria-label="قائمة العرض"><span></span><span></span></button>
+      </div>
+    </header>
+      <section class="wrap intro" aria-labelledby="headline">
+        <div class="story">
+          <a class="address" href="#location"><svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg>إسطنبول <i></i> أرناؤوط كوي <i></i> هاجي ماشلي</a>
+          <h1 id="headline">تملّك أرضاً في يني شهير… <em>واستلم شقة جاهزة للسكن دون دفع تكاليف البناء.</em></h1>
+          <p>امتلك قطعة أرض بمساحة 300 م² في إسطنبول، واختر بين استلام شقة جاهزة للسكن مقابل الأرض، أو تملّك شقتين عند تحمّل تكاليف البناء.</p><p>شركة البناء تتكفّل بكامل أعمال البناء مقابل الشقة الثانية.</p><p><strong>مدة التسليم: سنتان.</strong></p>
+          <div class="deal">
+            <a class="btn" href="#options">اكتشف خيارات التملّك <svg class="ico" aria-hidden="true"><use href="#i-plan"/></svg></a>
+            <a class="ask-price" href="#price"><span>سعر الإطلاق</span><strong><bdi class="digits">64,160</bdi> دولار</strong></a>
+          </div>
+        </div>
+        <figure class="film">
+          <div class="screen">
+            <video id="tour" controls muted playsinline webkit-playsinline loop preload="metadata" poster="./poster3d.jpg" width="1280" height="720" aria-label="جولة صامتة في التصوّر المعماري للمشروع">
+              <source src="./video3d.mp4" type="video/mp4">
+              <a href="./video3d.mp4">شاهد الجولة ثلاثية الأبعاد</a>
+            </video>
+            <button class="play-cover js-only" type="button" aria-label="تشغيل الجولة"><svg class="ico" aria-hidden="true"><use href="#i-play"/></svg></button>
+          </div>
+          <figcaption class="player">
+            <button type="button" class="toggle js-only" aria-label="تشغيل الفيديو"><svg class="ico" aria-hidden="true"><use href="#i-play"/></svg></button>
+            <span>جولة ثلاثية الأبعاد</span>
+            <input class="timeline js-only" type="range" dir="ltr" aria-label="موضع العرض بالثواني" min="0" max="30" value="0" step=".1">
+            <span class="timer" dir="ltr"><time>00:00</time> / 00:30</span>
+            <button type="button" class="expand js-only" aria-label="عرض الفيديو بملء الشاشة"><svg class="ico" aria-hidden="true"><use href="#i-expand"/></svg></button>
+          </figcaption>
+          <a class="fallback" href="./video3d.mp4" hidden>افتح فيديو المشروع مباشرة</a>
+        </figure>
+        <dl class="numbers">
+          <div><dt><svg class="ico" aria-hidden="true"><use href="#i-lot"/></svg>مساحة الأرض الإجمالية</dt><dd><bdi class="digits" data-count>300</bdi> م²</dd></div>
+          <div><dt><svg class="ico" aria-hidden="true"><use href="#i-plan"/></svg>المساحة الصافية للشقة تقريباً</dt><dd><bdi class="digits" data-count>80</bdi> م²</dd></div>
+          <div><dt><svg class="ico" aria-hidden="true"><use href="#i-meter"/></svg>سعر المتر التقريبي</dt><dd><bdi class="digits" data-count>214</bdi> دولار</dd></div>
+          <div><dt><svg class="ico" aria-hidden="true"><use href="#i-calendar"/></svg>مدة التسليم</dt><dd>سنتان</dd></div>
+        </dl>
+      </section>
+  </div>
 
-<style>
-.top{background:var(--navy);color:#C7CFE2;padding:16px 0}
-.top .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px}
-.brand{display:flex;align-items:center;gap:10px}
-.brand .em{height:44px;width:auto}.brand .wm{height:15px;width:auto}
-.top .where{font-size:12px;text-align:left;white-space:nowrap}
-</style>
-<header class="top"><div class="wrap">
-  <div class="brand"><img class="em" src="emblem.png" alt="TADFI HOME"><img class="wm" src="wordmark.png" alt=""></div>
-  <div class="where">هاجي ماشلي 113/9 · أرناؤوط كوي</div>
-</div></header>
+  <section class="band options" id="options" aria-labelledby="options-title">
+    <div class="wrap">
+      <div class="heading" data-rise>
+        <div class="eyeline">خيارا البناء</div>
+        <h2 id="options-title">شقة واحدة أم شقتان؟ القرار لك</h2>
+        <p class="intro-text">تتيح لك قطعة الأرض، وفق مخطط المشروع، إمكانية الحصول على شقتين، تتكوّن كل منهما من غرفتي نوم وصالة، بمساحة صافية تقارب 80 م² للشقة.</p>
+      </div>
+      <div class="choices">
+        <article data-rise>
+          <svg class="units" viewBox="0 0 124 99" aria-hidden="true"><use href="#i-unit" x="16" y="12" width="92" height="76"/></svg>
+          <div class="condition">دون تكاليف البناء</div>
+          <h3>شقة واحدة</h3>
+          <p>تدفع ثمن الأرض فقط، وتتولّى شركة البناء عملية البناء على نفقتها مقابل الشقة الثانية، لتستلم شقتك جاهزة للسكن.</p>
+          <a class="ink-link" href="https://wa.me/905538866899" data-wa="أرغب في معرفة شروط الشراكة مع المطوّر مقابل شقة واحدة." target="_blank" rel="noopener">اطلب تفاصيل العرض <svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg></a>
+        
+        </article>
+        <article data-rise>
+          <svg class="units" viewBox="0 0 124 99" aria-hidden="true"><use href="#i-unit" x="30" y="0" width="92" height="76"/><use href="#i-unit" x="0" y="22" width="92" height="76"/></svg>
+          <div class="condition">ملكية كاملة للشقتين</div>
+          <h3>شقتان</h3>
+          <p>تدفع ثمن الأرض وتكاليف البناء، لتستلم شقتين جاهزتين للسكن، مع إمكانية السكن أو التأجير.</p>
+          <a class="ink-link" href="https://wa.me/905538866899" data-wa="أرغب في معرفة التكلفة التقديرية لبناء الشقتين إضافة إلى ثمن الأرض." target="_blank" rel="noopener">اكتشف تكاليف البناء <svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg></a>
+        
+        </article>
+      </div>
+    </div>
+  </section>
+  <section class="band location" id="location" aria-labelledby="map-title">
+    <div class="wrap geo">
+      <div class="heading" data-rise>
+        <div class="eyeline">موقع في قلب يني شهير</div>
+        <h2 id="map-title">استثمار في منطقة تشهد تطوراً عمرانياً.</h2>
+        <p class="intro-text">تقع أرض المشروع، القطعة رقم <bdi>113/9</bdi>، في حي هاجي ماشلي بمنطقة أرناؤوط كوي في إسطنبول، بالقرب من مشاريع سكنية كبرى ومناطق التطوير العمراني.</p>
+      <ul><li>11.6 كم من مطار إسطنبول بخط مستقيم.</li><li>3 كم تقريباً من المسار المخطط لقناة إسطنبول.</li><li>بالقرب من مشاريع توكي وإملاك كونوت.</li></ul><a class="ink-link" href="#project-map">استكشف موقع المشروع</a></div>
+      <div class="map-shell original-maps" id="project-map" data-rise>
+        <figure>
+          <figcaption>إسطنبول وموقع يني شهير</figcaption>
+          <a class="large-photo" href="./map-yenisehir.jpg" data-gallery="maps" data-name="إسطنبول وموقع يني شهير" aria-label="تكبير الخريطة: إسطنبول وموقع يني شهير">
+            <img src="./map-yenisehir.jpg" alt="إسطنبول وموقع يني شهير" loading="lazy" width="1840" height="1489">
+            <span class="enlarge"><svg class="ico" aria-hidden="true"><use href="#i-expand"/></svg></span>
+          </a>
+        </figure>
+        <figure>
+          <figcaption>تكبير منطقة يني شهير</figcaption>
+          <a class="large-photo" href="./map-zoom.jpg" data-gallery="maps" data-name="تكبير منطقة يني شهير" aria-label="تكبير الخريطة: تكبير منطقة يني شهير">
+            <img src="./map-zoom.jpg" alt="تكبير منطقة يني شهير" loading="lazy" width="1380" height="2013">
+            <span class="enlarge"><svg class="ico" aria-hidden="true"><use href="#i-expand"/></svg></span>
+          </a>
+        </figure>
+      </div>
+      <div class="places" aria-label="المعالم على الخريطة" data-rise>
+        <div class="place">
+          <button type="button" data-point="site" data-x="429" data-y="620" data-label="الأرض 113/9" aria-pressed="true"><span><svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg></span>الأرض <bdi dir="ltr">113/9</bdi></button>
+          <p>القطعة <bdi dir="ltr">113/9</bdi> في هاجي ماشلي · مساحة الأرض 300 م²</p>
+        </div>
+        <div class="place">
+          <button type="button" data-point="airport" data-x="565" data-y="162" data-label="مطار إسطنبول" aria-pressed="false"><span>1</span>مطار إسطنبول الدولي</button>
+          <p>نحو 11.6 كم بخط مستقيم من الأرض.</p>
+        </div>
+        <div class="place">
+          <button type="button" data-point="toki" data-x="228" data-y="438" data-label="مشاريع توكي" aria-pressed="false"><span>3</span>مشاريع توكي <bdi>TOKİ</bdi></button>
+          <p>100,000 وحدة سكنية مخطّط لها، منها 16,000 في المرحلة الأولى.</p>
+        </div>
+        <div class="place">
+          <button type="button" data-point="emlak" data-x="357" data-y="440" data-label="الخطوط التركية وإملاك" aria-pressed="false"><span>4</span>الخطوط التركية وإملاك كونوت</button>
+          <p>تضم المرحلة الأولى 14,000 وحدة سكنية، وموعد إنجازها المخطّط في 2026.</p>
+        </div>
+        <div class="place">
+          <button type="button" data-point="housing" data-x="453" data-y="701" data-label="مشاريع الإسكان" aria-pressed="false"><span>5</span>مشاريع الإسكان المجاورة</button>
+          <p>36,242 وحدة سكنية لتوكي وإملاك كونوت وشركات خاصة.</p>
+        </div>
+        <div class="place">
+          <button type="button" data-point="canal" data-x="528" data-y="978" data-label="قناة إسطنبول" aria-pressed="false"><span>6</span>مسار قناة إسطنبول</button>
+          <p>يبعد المسار المقترح نحو 3 كم عن الأرض.</p>
+        </div>
+      </div>
+    </div>
+  </section>
 
-<style>
-.hero{padding:28px 0 56px}
-.badge{display:inline-block;background:var(--gold-bright);color:#1A1405;font-weight:700;font-size:15px;padding:6px 16px;border-radius:30px;margin-bottom:18px}
-.hero h1{font-size:clamp(32px,8.4vw,54px);line-height:1.3}
-.hero h1 .big{display:block;color:var(--gold-bright);font-size:1.4em;line-height:1.35;white-space:nowrap}
-.addr{color:#C7CFE2;font-size:17px;margin:10px 0 26px;display:flex;align-items:center;gap:8px}
-.addr svg{width:20px;height:20px;fill:var(--gold-bright);flex:none}
-.ready{display:inline-flex;align-items:center;gap:10px;border:1.5px solid var(--gold-bright);border-radius:14px;padding:9px 16px;font-family:var(--display);font-weight:700;font-size:clamp(17px,4.6vw,22px);line-height:1.5;margin:14px 0 2px}
-.ready svg{width:24px;height:24px;fill:var(--gold-bright);flex:none}
-.ready b{color:var(--gold-bright);font-weight:800}
-.ready.r2{display:flex;width:fit-content;margin-top:8px}
-.videobox{border-radius:20px;overflow:hidden;border:1px solid var(--line-dark);background:#000;aspect-ratio:16/9}
-.videobox video{width:100%;height:100%;object-fit:cover}
-.vcap{font-size:13.5px;color:#8E9AB8;margin-top:8px}
-.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:26px}
-.stat{border:1px solid rgba(230,188,74,.35);background:rgba(255,255,255,.05);border-radius:16px;padding:14px 12px}
-.stat .v{font-family:var(--display);font-weight:800;font-size:clamp(20px,5.2vw,40px);line-height:1.3;white-space:nowrap}
-.stat .v small{font-size:.55em;color:#C7CFE2;font-weight:700}
-.stat .l{font-size:12.5px;color:#A9B3CC;line-height:1.5;margin-top:2px}
-.stat.hl{border-color:var(--gold-bright);background:rgba(230,188,74,.14)}
-.stat.hl .v,.stat.hl .v small{color:var(--gold-bright)}
-@media (min-width:860px){.hero{padding:48px 0 84px}.hero .cols{align-items:start}.stat{padding:20px 22px}.stat .l{font-size:15px}}
-</style>
-<section class="hero dark"><div class="wrap cols">
-  <div>
-    <span class="badge">فرصة سعر خاص بالإطلاق</span>
-    <h1>300 م² أرض = <span class="big">حق شقتين</span></h1>
-    <p class="ready"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm-1.4 14.6L6 12l1.4-1.4 3.2 3.2 6-6L18 9.2l-7.4 7.4z"/></svg><span>تستلم الشقة <b class="num nw">جاهزة للسكن 100%</b></span></p>
-    <p class="ready r2"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.65 10C11.83 7.67 9.61 6 7 6c-3.31 0-6 2.69-6 6s2.69 6 6 6c2.61 0 4.83-1.67 5.65-4H17v4h4v-4h2v-4H12.65zM7 14c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2z"/></svg><span><b>سنتان فقط</b> وتستلم مفتاح شقتك</span></p>
-    <p class="addr"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C8 2 5 5.1 5 9c0 5.3 7 13 7 13s7-7.7 7-13c0-3.9-3-7-7-7zm0 9.6A2.6 2.6 0 1 1 12 6.4a2.6 2.6 0 0 1 0 5.2z"/></svg>هاجي ماشلي 113/9 · أرناؤوط كوي / إسطنبول</p>
-    <div class="stats">
-      <div class="stat"><div class="v num">300 <small>م²</small></div><div class="l">المساحة الإجمالية للأرض</div></div>
-      <div class="stat"><div class="v num">≈ 161 <small>م²</small></div><div class="l">مساحة البناء الإجمالية</div></div>
-      <div class="stat hl"><div class="v num">214 <small>دولار</small></div><div class="l">سعر المتر في الإطلاق</div></div>
+  <section class="band nearby" id="nearby" aria-labelledby="near-title">
+    <div class="wrap duo">
+      <div class="neighborhood" data-rise>
+        <div class="eyeline">الجوار</div>
+        <h2 id="near-title">على بُعد 200 متر فقط من أقرب مشروع فلل</h2>
+        <p class="intro-text">يتميّز موقع الأرض بقربه من مجموعة من المشاريع السكنية والفلل الراقية في حي هاجي ماشلي.</p>
+        <table class="villa-table"><thead><tr><th>المشروع</th><th>المسافة</th></tr></thead><tbody><tr><td><bdi>Marve Villaları 2</bdi></td><td>200 متر</td></tr><tr><td><bdi>Marve Villaları 1</bdi></td><td>900 متر</td></tr><tr><td><bdi>Marve Lounge Villaları</bdi></td><td>1 كم</td></tr><tr><td><bdi>Vadi Pegasus Villaları</bdi></td><td>1 كم</td></tr></tbody></table>
+        <p class="annotation">المسافات تقريبية. تُعرض الفلل في المشاريع المجاورة بسعر يقارب <bdi>684,000</bdi> دولار للفيلا.</p>
+      </div>
+      <figure data-rise>
+        <a href="./satmap.jpg" class="large-photo" data-gallery="area" data-name="موقع القطعة بجوار تجمّعات الفلل" aria-label="تكبير صورة المنطقة">
+          <img src="./satmap.jpg" alt="مشاريع الفلل ملوّنة بالأصفر وموقع الأرض في الدائرة الخضراء" width="1400" height="1247" loading="lazy">
+          <span class="enlarge"><svg class="ico" aria-hidden="true"><use href="#i-expand"/></svg></span>
+        </a>
+        <figcaption class="satkey"><span>موقع الأرض</span><span>تجمّعات الفلل</span></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="band project dark" id="project" aria-labelledby="project-title">
+    <div class="wrap duo">
+      <div class="description" data-rise>
+        <div class="eyeline">التصوّر المعماري</div>
+        <h2 id="project-title">تصوّر المشروع… حيث تلتقي الراحة بجمال التصميم</h2>
+        <p class="intro-text">ثلاث بنايات بتصميم عصري، تتوسّطها مساحات خضراء مشتركة، ضمن بيئة سكنية تجمع بين الراحة والخصوصية.</p>
+        <p>يتضمّن التصميم المقترح:</p><ul><li>مسبحاً.</li><li>ملعباً.</li><li>مساحات خضراء.</li><li>مواقف للسيارات.</li><li>شققاً من غرفتي نوم وصالة بمساحة تقارب 80 م².</li></ul><p><strong>شقتك جاهزة للسكن بالكامل، وفق مدة التسليم المتفق عليها.</strong></p><a class="btn" href="#tour" id="watch-tour">شاهد الجولة ثلاثية الأبعاد</a>
+      </div>
+      <figure data-rise>
+        <div class="slide-tabs js-only" role="group" aria-label="طريقة عرض المشروع">
+          <button type="button" aria-pressed="true">المخطط العلوي</button>
+          <button type="button" aria-pressed="false">واجهات البنايات</button>
+        </div>
+        <div class="visuals">
+          <a class="large-photo" href="./siteplan.jpg" data-gallery="design" data-name="المخطط العلوي للمشروع" aria-label="تكبير المخطط العلوي">
+            <img src="./siteplan.jpg" alt="تصوّر لتوزيع البنايات والمسبح والملعب والمواقف" width="1200" height="1078" loading="lazy">
+            <span class="enlarge"><svg class="ico" aria-hidden="true"><use href="#i-expand"/></svg></span>
+          </a>
+          <a class="large-photo" href="./render.jpg" data-gallery="design" data-name="تصوّر واجهات البنايات" aria-label="تكبير تصوّر الواجهات">
+            <img src="./render.jpg" alt="تصوّر واجهات البنايات الثلاث من جهة الشارع" width="1200" height="1608" loading="lazy">
+            <span class="enlarge"><svg class="ico" aria-hidden="true"><use href="#i-expand"/></svg></span>
+          </a>
+        </div>
+      </figure>
+    </div>
+  </section>
+
+  <section class="band pricing" id="price" aria-labelledby="price-title">
+    <div class="wrap duo">
+      <div data-rise>
+        <div class="eyeline">سعر الإطلاق</div>
+        <h2 id="price-title">فرصة الإطلاق بسعر استثنائي</h2>
+        <p>قطعة أرض بمساحة 300 م²</p><p><del><bdi>71,191 $</bdi></del></p><p class="price-line"><bdi class="digits">64,160 $</bdi></p><p class="saving">خصم يقارب <bdi>10%</bdi></p><p><strong>توفّر <bdi data-count class="digits">7,031</bdi> دولاراً</strong></p><p>سعر المتر المربع <strong><bdi>214 $</bdi> تقريباً</strong></p></div>
+      <div data-rise><p class="intro-text">امتلك أرضك بسعر الإطلاق، واختر طريقة التملّك التي تناسب أهدافك وميزانيتك:</p><ul><li><strong>شقة واحدة:</strong> تدفع ثمن الأرض فقط، وتتكفّل شركة البناء بتكاليف البناء مقابل الشقة الثانية.</li><li><strong>شقتان:</strong> تدفع ثمن الأرض وتكاليف البناء، وتحتفظ بالشقتين.</li></ul><a class="btn" data-wa href="https://wa.me/905538866899" target="_blank" rel="noopener">احصل على تفاصيل العرض</a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer id="contact" class="dark">
+  <div class="wrap">
+    <div class="reach" data-rise>
+      <div>
+        <div class="eyeline">التواصل عبر واتساب</div>
+        <h2>خطوتك الأولى نحو التملّك في إسطنبول.</h2>
+        <p>تعرّف على تفاصيل المشروع، وخيارات التملّك، والتكاليف وشروط الاتفاق مع فريق <bdi>TADFI HOME</bdi>.</p>
+      </div>
+      <a class="btn" href="https://wa.me/905538866899" target="_blank" rel="noopener" data-wa><svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg>تواصل معنا عبر واتساب</a>
+    </div>
+    <div class="end">
+      <a class="logo" href="#top" aria-label="تادفي هوم، بداية العرض">
+        <img src="./emblem.png" alt="" width="300" height="298"><img src="./wordmark.png" alt="TADFI HOME" width="420" height="54">
+      </a>
+      <div class="contacts"><a dir="ltr" href="tel:+905538866899">+90 553 886 68 99</a><a dir="ltr" href="mailto:Tadfihome@gmail.com">Tadfihome@gmail.com</a></div>
+      <a class="back" href="#top" aria-label="العودة إلى بداية العرض"><svg class="ico up" aria-hidden="true"><use href="#i-left"/></svg></a>
     </div>
   </div>
-  <div>
-    <div class="videobox"><video controls autoplay loop muted playsinline preload="auto" poster="poster3d.jpg"><source src="video3d.mp4" type="video/mp4"></video></div>
-    <p class="vcap">جولة ثلاثية الأبعاد حول المشروع · 30 ثانية</p>
+</footer>
+<aside class="dock dark" aria-label="سعر الأرض والتواصل المباشر" inert>
+  <div class="wrap">
+    <a href="#price" class="dock-price"><span>سعر الأرض · 300 م²</span><strong><bdi class="digits">64,160</bdi> دولار</strong></a>
+    <a class="btn" href="https://wa.me/905538866899" target="_blank" rel="noopener" data-wa><svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg>تواصل معنا عبر واتساب</a>
   </div>
-</div></section>
+</aside>
 
-<style>
-.mapf{display:block;cursor:zoom-in}
-.mapf img{width:100%}
-.zoomhint{font-size:13.5px;color:var(--muted);margin-top:8px;text-align:center}
-.zoomh{font-family:var(--display);font-weight:700;font-size:18px;margin:22px 0 10px}
-.nw{white-space:nowrap}
-.mkey{display:flex;flex-wrap:wrap;gap:8px 22px;margin:18px 0 12px;font-weight:600;font-size:15px}
-.mkey span{display:flex;align-items:center;gap:8px}
-.mkey i{width:34px;height:6px;border-radius:4px;display:block}
-.mleg{list-style:none;display:grid;gap:10px}
-.mleg li{background:var(--card);border-radius:16px;padding:12px 16px;display:grid;grid-template-columns:auto 1fr;gap:0 14px;align-items:center;box-shadow:0 10px 24px -20px rgba(15,28,54,.5)}
-.mleg li i{font-style:normal;width:40px;height:40px;border-radius:50%;color:#fff;font-weight:700;font-size:20px;display:flex;align-items:center;justify-content:center;grid-row:span 2;border:2.5px solid var(--navy)}
-.mleg li b{font-family:var(--display);font-weight:800;font-size:17.5px;line-height:1.5}
-.mleg li span{font-size:15px;color:var(--muted);line-height:1.5}
-.mleg li.me{background:var(--navy)}.mleg li.me b{color:var(--gold-bright)}.mleg li.me span{color:#DCE2F0}.mleg li.me i{color:var(--navy);border-color:#fff}
-.mnote{font-size:13px;color:var(--muted);margin-top:12px}
-@media (min-width:860px){#yenisehir .cols{align-items:start}}
-</style>
-<section id="yenisehir"><div class="wrap">
-  <div class="eyebrow">الموقع على الخريطة</div>
-  <h2>الأرض داخل يني شهير</h2>
-  <p class="lead" style="margin-bottom:22px">داخل حدود يني شهير، قرب قناة إسطنبول ومطار إسطنبول، وحولها المشاريع السكنية الكبرى.</p>
-  <div class="cols">
-    <div>
-      <a class="frame mapf" href="map-yenisehir.jpg" target="_blank" rel="noopener"><img src="map-yenisehir.jpg" alt="خريطة تبيّن حدود يني شهير وقناة إسطنبول ومطار إسطنبول وموقع الأرض والمشاريع السكنية، مع مضيق البوسفور وبحر مرمرة" width="1840" height="1489"></a>
-      <p class="zoomhint">اضغط على الخريطة لتكبيرها</p>
-      <h3 class="zoomh">تكبير منطقة يني شهير</h3>
-      <a class="frame mapf" href="map-zoom.jpg" target="_blank" rel="noopener"><img src="map-zoom.jpg" alt="تكبير منطقة يني شهير: الإطار الأحمر لحدودها، وداخلها الأرض والمشاريع السكنية وقناة إسطنبول، وفوقها المطار" width="1380" height="2013"></a>
-    </div>
-    <div>
-      <div class="mkey"><span><i style="background:#E2061B"></i>حدود يني شهير</span><span><i style="background:#E08A1E"></i>المترو</span></div>
-      <ol class="mleg">
-        <li><i style="background:#0F1D36;border-color:#D8B45A">1</i><b>مطار إسطنبول الدولي</b><span class="num">على بُعد 11,6 كم من الأرض</span></li>
-        <li class="me"><i style="background:#D9AE3F">2</i><b class="num">الأرض · هاجي ماشلي 113/9</b><span>داخل حدود يني شهير</span></li>
-        <li><i style="background:#D4506A">3</i><b>توكي <bdi dir="ltr">TOKİ</bdi></b><span class="num">100.000 وحدة سكنية · المرحلة الأولى 16.000 وحدة</span></li>
-        <li><i style="background:#E88A2A">4</i><b>الخطوط الجوية التركية + إملاك كونوت</b><span class="num">المرحلة الأولى 14.000 وحدة سكنية، تنتهي في 2026</span></li>
-        <li><i style="background:#3E9A63">5</i><b>توكي + إملاك كونوت والشركات الخاصة</b><span class="num">36.242 وحدة سكنية</span></li>
-        <li><i style="background:#1F7FD6">6</i><b>قناة إسطنبول</b><span class="num">على بُعد نحو 3 كم من الأرض</span></li>
-      </ol>
-      <p class="mnote">خريطة توضيحية · المسافة إلى المطار تقريبية بخط مستقيم</p>
-    </div>
+<dialog class="viewer dark" aria-labelledby="photo-title">
+  <div class="viewer-bar">
+    <button type="button" class="close" aria-label="إغلاق" autofocus><svg class="ico" aria-hidden="true"><use href="#i-close"/></svg></button>
+    <h2 id="photo-title"></h2>
+    <button type="button" class="magnify" aria-label="تكبير الصورة" aria-pressed="false"><svg class="ico" aria-hidden="true"><use href="#i-plus"/></svg></button>
   </div>
-</div></section>
-
-<style>
-.vprice{background:var(--navy);color:#fff;border-radius:18px;padding:18px 22px;margin:22px 0}
-.vprice .p{font-family:var(--display);font-weight:800;font-size:clamp(30px,7vw,46px);color:var(--gold-bright);line-height:1.4}
-.vprice .d{color:#DCE2F0;font-size:16px}
-.listh{font-family:var(--display);font-weight:700;font-size:19px;margin:26px 0 6px}
-.villa{display:grid;grid-template-columns:1fr auto;gap:2px 14px;padding:12px 0;border-bottom:1px solid var(--line)}
-.villa b{font-weight:700;direction:ltr;text-align:right}
-.villa .km{color:var(--gold);font-weight:700;grid-row:span 2;align-self:center;white-space:nowrap}
-.villa span{color:var(--muted);font-size:15px}
-.land{background:var(--card);border-radius:16px;border-right:5px solid var(--gold-bright);padding:16px 20px;margin-top:22px;display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;box-shadow:0 14px 30px -22px rgba(15,28,54,.5)}
-.land b{font-family:var(--display);font-weight:800;font-size:28px;color:var(--gold);white-space:nowrap}
-.near{margin-top:44px}
-.dist{display:grid;gap:12px;margin-top:14px}
-.drow{background:var(--card);border-radius:16px;padding:14px 18px;display:grid;grid-template-columns:auto 1fr auto;gap:4px 14px;align-items:center;box-shadow:0 10px 24px -20px rgba(15,28,54,.5)}
-.drow i{font-style:normal;width:34px;height:34px;border-radius:50%;background:var(--navy);color:var(--gold-bright);font-weight:700;display:flex;align-items:center;justify-content:center;grid-row:span 2}
-.drow .n b{display:block;font-size:17px;line-height:1.4}.drow .n span{font-size:13.5px;color:var(--muted)}
-.drow .k{font-family:var(--display);font-weight:800;font-size:26px;color:var(--gold);white-space:nowrap;grid-row:span 2}
-.drow .k small{font-size:.6em}
-.bar{grid-column:2;height:5px;border-radius:3px}
-@media (min-width:860px){.dist{grid-template-columns:1fr 1fr}}
-</style>
-<section id="location"><div class="wrap">
-  <div class="cols">
-    <div>
-      <div class="eyebrow">لماذا الموقع مهم؟</div>
-      <h2>بجوار مشاريع الفلل مباشرة</h2>
-      <p class="lead">القطعة في قلب تجمعات الفلل في المنطقة؛ مجاورة لمركز البلدة ومنطقة الإسكان الجماعي، ومتصلة بالطريق الرئيسية.</p>
-      <div class="vprice"><div class="p num">≈ 684 ألف دولار</div><div class="d">تُباع الفلل في المشاريع المجاورة ضمن هذا النطاق السعري.</div></div>
-    </div>
-    <figure class="frame"><img src="satmap.jpg" alt="صورة بالأقمار الصناعية لموقع الأرض وحولها مشاريع الفلل ومركز البلدة" width="1400" height="1247"></figure>
+  <div class="photo-canvas"><img alt=""></div>
+  <div class="slide-nav">
+    <button type="button" aria-label="الصورة السابقة"><svg class="ico right" aria-hidden="true"><use href="#i-left"/></svg></button>
+    <output dir="ltr"></output>
+    <button type="button" aria-label="الصورة التالية"><svg class="ico" aria-hidden="true"><use href="#i-left"/></svg></button>
   </div>
-  <div style="max-width:780px">
-    <div>
-      <h3 class="listh">مشاريع الفلل في المنطقة</h3>
-      <div class="villa"><b>Marve Villaları 1</b><div class="km num">0,9 كم</div><span>هاراتشي · 23 فيلا (16 توأم، 7 مستقلة)</span></div>
-      <div class="villa"><b>Marve 2</b><div class="km num">0,2 كم</div><span>مشروع قيد الإنشاء</span></div>
-      <div class="villa"><b>Marve Lounge Villaları</b><div class="km num">≈ 1 كم</div><span>هاراتشي / بيغاسوس · 4 فلل بوتيك بحديقة ومسبح خاصين</span></div>
-      <div class="villa"><b>Vadi Pegasus Villaları</b><div class="km num">1,0 كم</div><span>هاراتشي بيغاسوس · مكتمل</span></div>
-      <div class="land"><span>أرض 300 م² في المنطقة نفسها، بسعر الإطلاق</span><b class="num">64.160 دولار</b></div>
-    </div>
-  </div>
-</div></section>
+</dialog>
+<script>
+'use strict';
 
-<style>.band{background:#EFE9DD}</style>
-<style>
-.two{display:flex;align-items:center;gap:18px;margin:-6px 0 8px}
-.two .d{font-family:var(--display);font-weight:800;font-size:clamp(120px,30vw,210px);line-height:1;color:var(--gold)}
-.two .w{font-family:var(--display);font-weight:800;font-size:clamp(32px,8vw,56px);line-height:1.3}
-.two .w2{font-family:var(--display);font-weight:700;font-size:clamp(24px,6vw,40px);color:var(--navy-2)}
-.apts{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:20px}
-.apt{background:var(--card);border-radius:16px;border-top:4px solid var(--gold-bright);padding:16px 18px;box-shadow:0 12px 28px -22px rgba(15,28,54,.5)}
-.apt .k{font-size:14px;color:var(--gold);font-weight:700}.apt .v{font-family:var(--display);font-weight:700;font-size:clamp(16px,4.2vw,22px);line-height:1.6}
-</style>
-<section id="result" class="band"><div class="wrap cols">
-  <div>
-    <h2>النتيجة</h2>
-    <div class="two"><span class="d num">2</span><div><div class="w">شقتان</div><div class="w2">من نوع <bdi dir="ltr">2+1</bdi></div></div></div>
-    <p class="lead">شقتان <bdi dir="ltr">2+1</bdi>، كل واحدة بحوالي 80 م² إجمالي. يكتمل المشروع <b class="nw">خلال سنتين</b>، وتستلمها <b class="num nw">جاهزة للسكن 100%</b>: تستلم المفتاح وتسكن مباشرة.</p>
-    <div class="apts">
-      <div class="apt"><div class="k">الشقة 1</div><div class="v num"><bdi dir="ltr">2+1</bdi> · ≈ 80 م² إجمالي</div></div>
-      <div class="apt"><div class="k">الشقة 2</div><div class="v num"><bdi dir="ltr">2+1</bdi> · ≈ 80 م² إجمالي</div></div>
-    </div>
-  </div>
-  <figure class="frame"><img src="siteplan.jpg" alt="مخطط الموقع من الأعلى: ثلاث بنايات مع مسبح وملعب ومواقف سيارات" width="1200" height="1078"></figure>
-</div></section>
+const one = (selector, root = document) => root.querySelector(selector);
+const many = (selector, root = document) => [...root.querySelectorAll(selector)];
+const reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
+const clamp = (x, min, max) => Math.max(min, Math.min(max, x));
+function icon(button, name, label) {
+  one('use', button).setAttribute('href', '#i-' + name);
+  button.setAttribute('aria-label', label);
+}
 
-<style>
-.opts{display:grid;gap:16px;margin-top:10px}
-.opt{border-radius:22px;padding:26px 24px}
-.opt .k{font-weight:700;font-size:15px;margin-bottom:6px}
-.opt .q{font-size:19px;font-weight:600}
-.opt .b{font-family:var(--display);font-weight:800;font-size:clamp(44px,11vw,68px);line-height:1.4;margin-top:10px;white-space:nowrap}
-.opt .d{font-size:17px}
-.opt.g{background:var(--gold-bright);color:#1A1405}.opt.g .k{color:#5A4106}
-.opt.o{border:1.5px solid rgba(230,188,74,.5);background:rgba(255,255,255,.05)}.opt.o .k{color:var(--gold-bright)}.opt.o .d{color:#C7CFE2}
-@media (min-width:860px){.opts{grid-template-columns:1fr 1fr;gap:28px}.opt{padding:40px}}
-</style>
-<section id="options" class="dark"><div class="wrap">
-  <div class="eyebrow">خياران</div>
-  <h2>شقتان أو شقة واحدة</h2>
-  <p style="color:#DCE2F0;font-size:18px;margin:-6px 0 18px">في الخيارين تستلم الشقة <b class="num nw" style="color:var(--gold-bright)">جاهزة للسكن 100%</b> <span class="nw">خلال سنتين.</span></p>
-  <div class="opts">
-    <div class="opt g"><div class="k">الخيار الأول</div><div class="q">إذا تحمّل المستثمر تكلفة البناء</div><div class="b">شقتان</div><div class="d num">تكون الشقتان للمستثمر، <span class="nw">جاهزتين للسكن 100%.</span></div></div>
-    <div class="opt o"><div class="k">الخيار الثاني</div><div class="q">إذا أُعطيت الأرض مقابل حصة من البناء</div><div class="b">شقة واحدة</div><div class="d num">تبقى للمستثمر شقة واحدة تقديرياً دون دفع تكلفة البناء، <span class="nw">جاهزة للسكن 100%.</span></div></div>
-  </div>
-</div></section>
+function navigation() {
+  const menu = one('.menu');
+  const list = one('#navigation');
+  function setMenu(open) {
+    menu.setAttribute('aria-expanded', String(open));
+    list.classList.toggle('open', open);
+  }
+  menu.addEventListener('click', () => setMenu(!list.classList.contains('open')));
+  document.addEventListener('click', event => {
+    if (!menu.contains(event.target)) setMenu(false);
+  });
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && list.classList.contains('open')) {
+      setMenu(false);
+      menu.focus();
+    }
+  });
+  one('.mast').addEventListener('focusout', event => {
+    if (event.relatedTarget && !event.currentTarget.contains(event.relatedTarget)) setMenu(false);
+  });
 
-<style>
-.bigprice{white-space:nowrap;font-family:var(--display);font-weight:800;font-size:clamp(40px,12.5vw,112px);line-height:1.3;color:var(--navy)}
-.bigprice span{color:var(--gold)}
-.sub{color:var(--muted);font-size:18px}
-.rate{display:inline-block;background:var(--card);border:1.5px solid var(--gold-bright);border-radius:30px;padding:8px 20px;font-weight:600;font-size:15.5px;margin:16px 0 24px}
-.tbl{background:var(--card);border-radius:20px;overflow:hidden;box-shadow:0 20px 44px -30px rgba(15,28,54,.55)}
-.tr{display:grid;grid-template-columns:1fr 1fr 1.25fr;gap:8px;align-items:center;padding:16px 16px;border-bottom:1px solid #EEE7DA;font-size:clamp(14.5px,3.9vw,20px)}
-.tr.th{font-size:13px;color:var(--muted);font-weight:600;background:#FBF8F2;padding:12px 16px}
-.tr .rk{font-weight:700}
-.tr.launch{background:#FBF1D6}.tr.launch .rk,.tr.launch b{color:#7A5405}
-.tr.save{background:var(--navy);color:#fff;border-bottom:0}.tr.save b{color:var(--gold-bright)}
-@media (min-width:860px){.tr{padding:20px 32px}.tr.th{padding:14px 32px;font-size:15px}}
-</style>
-<section id="price"><div class="wrap">
-  <h2>التسعير</h2>
-  <div class="bigprice num">64.160 <span>دولار</span></div>
-  <div class="sub">خاص بالإطلاق، 300 م²</div>
-  <div class="rate num">سعر الصرف: 1 دولار = 51,2 ليرة</div>
-  <div class="tbl num" role="table">
-    <div class="tr th" role="row"><div role="columnheader"></div><div role="columnheader">سعر المتر المربع</div><div role="columnheader">إجمالي 300 م²</div></div>
-    <div class="tr" role="row"><div class="rk" role="rowheader">البيع العادي</div><div role="cell">237 دولار</div><div role="cell">71.191 دولار</div></div>
-    <div class="tr launch" role="row"><div class="rk" role="rowheader">سعر الإطلاق</div><div role="cell"><b>214 دولار</b></div><div role="cell"><b>64.160 دولار</b></div></div>
-    <div class="tr save" role="row"><div class="rk" role="rowheader">التوفير</div><div role="cell"><b>23 دولار</b></div><div role="cell"><b>7.031 دولار</b>، حوالي 10%</div></div>
-  </div>
-</div></section>
+  const intro = 'السلام عليكم، أنا مهتم بأرض يني شهير 113/9 في هاجي ماشلي. ';
+  many('[data-wa]').forEach(link => {
+    const message = link.dataset.wa || 'أرغب في معرفة تفاصيل عرض 300 م² وسعر الأرض وتكلفة كل خيار.';
+    link.href = link.href + '?text=' + encodeURIComponent(intro + message);
+  });
 
-<style>
-.sum{position:relative;overflow:hidden}
-.sum::before{content:"";position:absolute;inset:0;background:url(render.jpg) center 35%/cover;opacity:.16}
-.sum .wrap{position:relative}
-.sumprice{white-space:nowrap;font-family:var(--display);font-weight:800;font-size:clamp(40px,12.5vw,120px);line-height:1.3;color:var(--gold-bright);margin-bottom:20px}
-.c3{display:grid;gap:14px}
-.c{border:1px solid rgba(255,255,255,.18);background:rgba(15,28,54,.72);border-radius:20px;padding:22px 24px}
-.c .t{font-family:var(--display);font-weight:800;font-size:26px}
-.c .x{color:#C7CFE2;font-size:16px}
-.c.acc{border-color:var(--gold-bright)}.c.acc .t{color:var(--gold-bright)}
-@media (min-width:860px){.c3{grid-template-columns:repeat(2,1fr);gap:22px}}
-</style>
-<section id="summary" class="dark sum"><div class="wrap">
-  <div class="eyebrow">الخلاصة</div>
-  <div class="sumprice num">64.160 دولار</div>
-  <div class="c3">
-    <div class="c"><div class="t num">300 م² إجمالي</div><div class="x num">أرض 300 م² إجمالي مقابل 64.160 دولار</div></div>
-    <div class="c"><div class="t">حق شقتين</div><div class="x num">حق شقتين، أو شقة واحدة مقابل حصة من البناء. <span class="nw">تستلمها جاهزة للسكن 100%.</span></div></div>
-    <div class="c"><div class="t">التسليم خلال سنتين</div><div class="x">سنتان فقط وتستلم مفتاح شقتك.</div></div>
-    <div class="c acc"><div class="t">لفترة محدودة</div><div class="x">سعر الإطلاق سارٍ لفترة محدودة</div></div>
-  </div>
-</div></section>
+  const bar = one('.dock');
+  const trigger = one('.deal');
+  const footer = one('.reach');
+  function updateBar() {
+    const visible = trigger.getBoundingClientRect().bottom < 0 &&
+      footer.getBoundingClientRect().top > innerHeight - 105;
+    bar.classList.toggle('shown', visible);
+    bar.toggleAttribute('inert', !visible);
+  }
+  updateBar();
+  addEventListener('scroll', updateBar, {passive:true});
+  addEventListener('resize', updateBar);
+  addEventListener('load', updateBar);
+}
 
-<style>
-.contact{background:#0A1428;color:#C7CFE2;padding:44px 0 124px}
-.contact .brand{margin-bottom:22px}
-.contact h2{font-size:clamp(26px,6vw,38px);color:#fff;margin-bottom:6px}
-.contact .sub2{font-size:16px;color:#A9B3CC;margin-bottom:22px}
-.crow{display:grid;gap:12px;max-width:560px}
-.crow a{display:flex;align-items:center;justify-content:space-between;gap:14px;text-decoration:none;border-radius:16px;padding:14px 20px;border:1px solid var(--line-dark);background:rgba(255,255,255,.05);color:#fff}
-.crow a .k{font-size:14px;color:#A9B3CC}
-.crow a .v{font-weight:700;font-size:18px;direction:ltr;unicode-bidi:isolate}
-.crow a.wa{background:var(--gold-bright);border-color:var(--gold-bright);color:#1A1405}
-.crow a.wa .k{color:#5A4106;font-weight:700;font-size:16px}
-</style>
-<footer class="contact" id="contact"><div class="wrap">
-  <div class="brand"><img class="em" src="emblem.png" alt="TADFI HOME"><img class="wm" src="wordmark.png" alt=""></div>
-  <h2>تواصل معنا</h2>
-  <p class="sub2">للاستفسار والحجز</p>
-  <div class="crow">
-    <a class="wa" href="https://wa.me/905538866899"><span class="k">راسلنا على واتساب</span><span class="v num">+90 553 886 68 99</span></a>
-    <a href="tel:+905538866899"><span class="k">الهاتف</span><span class="v num">+90 553 886 68 99</span></a>
-    <a href="mailto:Tadfihome@gmail.com"><span class="k">البريد الإلكتروني</span><span class="v">Tadfihome@gmail.com</span></a>
-  </div>
-</div></footer>
+function animateSections() {
+  if (!('IntersectionObserver' in window) || reduced.matches) return;
+  function count(el) {
+    const finalText = el.textContent;
+    const target = Number(finalText.replaceAll(',', ''));
+    if (!Number.isFinite(target)) return;
+    const start = performance.now();
+    const format = new Intl.NumberFormat('en-US');
+    const accessible = document.createElement('span');
+    accessible.className = 'sr';
+    accessible.textContent = finalText;
+    const visible = document.createElement('span');
+    visible.setAttribute('aria-hidden', 'true');
+    el.replaceChildren(accessible, visible);
+    function tick(now) {
+      const t = clamp((now - start) / 950, 0, 1);
+      if (t >= 1 || reduced.matches) {
+        el.textContent = finalText;
+        return;
+      }
+      visible.textContent = format.format(Math.round(target * (1 - (1 - t) ** 3)));
+      requestAnimationFrame(tick);
+    }
+    tick(start);
+  }
+  const observe = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (!entry.isIntersecting) return;
+      observe.unobserve(entry.target);
+      if (reduced.matches) return;
+      if (entry.target.hasAttribute('data-count')) count(entry.target);
+      else entry.target.classList.add('risen');
+    });
+  }, {threshold:.08});
+  many('[data-rise],[data-count]').forEach(el => observe.observe(el));
+}
 
-<style>
-.sticky{position:fixed;bottom:0;left:0;right:0;background:var(--navy);border-top:1px solid var(--line-dark);padding:10px 0;z-index:20}
-.sticky .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px}
-.sticky .s1{color:#A9B3CC;font-size:12.5px;line-height:1.4}
-.sticky .s2{font-family:var(--display);font-weight:800;color:var(--gold-bright);font-size:21px;line-height:1.3}
-.sticky a{background:var(--gold-bright);color:#1A1405;font-weight:700;text-decoration:none;border-radius:30px;padding:11px 24px;font-size:16px;white-space:nowrap}
-</style>
-<div class="sticky"><div class="wrap">
-  <div><div class="s1">سعر الإطلاق · 300 م²</div><div class="s2 num">64.160 دولار</div></div>
-  <a href="#contact">تواصل معنا</a>
-</div></div>
+function filmPlayer() {
+  const film = one('.film');
+  const movie = one('#tour');
+  const toggle = one('.toggle');
+  const overlay = one('.play-cover');
+  const scrub = one('.timeline');
+  const elapsed = one('.timer time');
+  const expand = one('.expand');
+  let auto = !reduced.matches && !navigator.connection?.saveData;
+  let manuallyPaused = false;
+  let leaving = false;
+  movie.controls = false;
+  movie.muted = true;
 
+  function update() {
+    const running = !movie.paused && !movie.ended;
+    film.classList.toggle('playing', running);
+    overlay.tabIndex = running ? -1 : 0;
+    overlay.setAttribute('aria-hidden', String(running));
+    icon(toggle, running ? 'pause' : 'play', running ? 'إيقاف الفيديو مؤقتًا' : 'تشغيل الفيديو');
+  }
+  function frame() {
+    const duration = movie.duration || 30;
+    scrub.max = duration;
+    scrub.value = movie.currentTime;
+    scrub.style.setProperty('--track', 100 * movie.currentTime / duration + '%');
+    elapsed.textContent = '00:' + String(Math.floor(movie.currentTime)).padStart(2, '0');
+  }
+  function start() {
+    leaving = false;
+    const result = movie.play();
+    if (result) result.catch(() => update());
+  }
+  function change() {
+    manuallyPaused = !movie.paused;
+    if (manuallyPaused) movie.pause();
+    else { auto = true; start(); }
+  }
+  [overlay, toggle, movie].forEach(el => el.addEventListener('click', () => {
+    if (!movie.controls) change();
+  }));
+  movie.addEventListener('playing', update);
+  movie.addEventListener('pause', update);
+  movie.addEventListener('loadedmetadata', frame);
+  movie.addEventListener('timeupdate', frame);
+  scrub.addEventListener('input', () => {
+    movie.currentTime = Number(scrub.value);
+    frame();
+  });
+  function fallback() {
+    movie.controls = true;
+    one('.fallback',film).hidden = false;
+    film.classList.add('native');
+  }
+  movie.addEventListener('error', fallback);
+  one('source',movie).addEventListener('error', fallback);
+  if (movie.error) fallback();
+  movie.addEventListener('loadeddata', () => {
+    if (!film.classList.contains('native')) return;
+    film.classList.remove('native');
+    movie.controls = false;
+    one('.fallback',film).hidden = true;
+    update();
+  });
+  expand.addEventListener('click', async () => {
+    movie.controls = true;
+    try {
+      if (movie.requestFullscreen && document.fullscreenEnabled) await movie.requestFullscreen();
+      else if (movie.webkitEnterFullscreen) movie.webkitEnterFullscreen();
+      else throw Error('unavailable');
+    } catch {
+      movie.controls = false;
+      window.open(one('source',movie).src, '_blank', 'noopener');
+    }
+  });
+  function inline() {
+    if (!document.fullscreenElement && !film.classList.contains('native')) movie.controls = false;
+    update();
+  }
+  document.addEventListener('fullscreenchange', inline);
+  movie.addEventListener('webkitendfullscreen', inline);
+  if ('IntersectionObserver' in window) {
+    const watch = new IntersectionObserver(entries => {
+      if (document.fullscreenElement || movie.webkitDisplayingFullscreen) return;
+      if (entries[0].isIntersecting) {
+        if (auto && !manuallyPaused && (leaving || !movie.currentTime)) start();
+      } else if (!movie.paused) {
+        leaving = true;
+        movie.pause();
+      }
+    }, {threshold:.12});
+    watch.observe(movie);
+  } else if (auto) start();
+  reduced.addEventListener?.('change', event => {
+    if (event.matches) { auto = false; movie.pause(); }
+  });
+  update();
+}
+
+function gallery() {
+  const viewer = one('.viewer');
+  const canvas = one('.photo-canvas');
+  const photo = one('img', canvas);
+  const zoom = one('.magnify');
+  const nav = one('.slide-nav');
+  const tabs = many('.slide-tabs button');
+  const designs = many('[data-gallery="design"]');
+  let group = [];
+  let index = 0;
+
+  function showDesign(i) {
+    tabs.forEach((tab, j) => {
+      tab.setAttribute('aria-pressed', String(i === j));
+      designs[j].hidden = i !== j;
+    });
+  }
+  tabs.forEach((tab, i) => tab.addEventListener('click', () => showDesign(i)));
+  showDesign(0);
+  if (!viewer.showModal) return;
+  function scale(big, x = .5, y = .5) {
+    canvas.classList.toggle('big', big);
+    icon(zoom, big ? 'minus' : 'plus', big ? 'تصغير الصورة' : 'تكبير الصورة');
+    zoom.setAttribute('aria-pressed', String(big));
+    canvas.scrollLeft = canvas.scrollWidth * x - canvas.clientWidth / 2;
+    canvas.scrollTop = canvas.scrollHeight * y - canvas.clientHeight / 2;
+  }
+  function show(i) {
+    index = (group.length + i) % group.length;
+    const current = group[index];
+    scale(false);
+    photo.src = current.href;
+    photo.alt = current.dataset.name;
+    one('#photo-title').textContent = current.dataset.name;
+    one('output',nav).textContent = (index + 1) + ' / ' + group.length;
+    nav.hidden = group.length < 2;
+    if (current.dataset.gallery === 'design') showDesign(index);
+  }
+  many('a[data-gallery]').forEach(link => link.addEventListener('click', event => {
+    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    group = many('a[data-gallery]').filter(a => a.dataset.gallery === link.dataset.gallery);
+    show(group.indexOf(link));
+    viewer.showModal();
+  }));
+  one('.close', viewer).addEventListener('click', () => viewer.close());
+  many('button',nav).forEach((button,i) => button.addEventListener('click', () => show(index + (i ? 1 : -1))));
+  viewer.addEventListener('keydown', event => {
+    if (group.length === 1 || canvas.classList.contains('big')) return;
+    if (event.key === 'ArrowRight') show(index - 1);
+    if (event.key === 'ArrowLeft') show(index + 1);
+  });
+  zoom.addEventListener('click', () => scale(!canvas.classList.contains('big')));
+  canvas.addEventListener('click', event => {
+    if (canvas.classList.contains('big')) return scale(false);
+    const rect = canvas.getBoundingClientRect();
+    const ratio = Math.min(rect.width / photo.naturalWidth, rect.height / photo.naturalHeight);
+    const x = .5 + (event.clientX - rect.left - rect.width / 2) / (photo.naturalWidth * ratio);
+    const y = .5 + (event.clientY - rect.top - rect.height / 2) / (photo.naturalHeight * ratio);
+    scale(true, clamp(x,0,1), clamp(y,0,1));
+  });
+  let touch = null;
+  canvas.addEventListener('touchstart', event => {
+    touch = event.touches.length === 1 ? event.touches[0] : null;
+  }, {passive:true});
+  canvas.addEventListener('touchend', event => {
+    if (!touch || group.length < 2 || canvas.classList.contains('big')) return;
+    const dx = event.changedTouches[0].clientX - touch.clientX;
+    const dy = event.changedTouches[0].clientY - touch.clientY;
+    if (Math.abs(dx) > 55 && Math.abs(dx) > 2 * Math.abs(dy)) show(index + Math.sign(dx));
+    touch = null;
+  }, {passive:true});
+}
+
+function locationMap() {
+  const buttons = many('.places [data-point]');
+  buttons.forEach(button => button.addEventListener('click', () => {
+    buttons.forEach(other => other.setAttribute('aria-pressed', String(other === button)));
+  }));
+}
+
+document.documentElement.classList.add('ready');
+navigation();
+gallery();
+filmPlayer();
+locationMap();
+animateSections();
+document.getElementById('watch-tour').addEventListener('click', () => {
+  document.getElementById('tour').play().catch(() => {});
+});
+</script>
 </body>
 </html>
