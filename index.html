@@ -510,6 +510,20 @@ html:has(dialog[open]) { overflow:hidden }
 #headline em {font-size:inherit}
 .story p {max-width:54ch}
 .band ul {list-style:disc;padding-inline-start:1.4em;margin-block:1em;line-height:1.9}
+@media (max-width:790px) {
+  .intro { row-gap:0 }
+  .story { display:contents }
+  .address { order:1 }
+  #headline { order:2 }
+  .film { order:3; margin-top:22px }
+  .story p { order:4 }
+  .story p:first-of-type { margin-top:24px }
+  .deal { order:5 }
+  .numbers { order:6; margin-top:18px }
+}
+@media (max-width:790px) and (prefers-reduced-motion:no-preference) {
+  .address,#headline,.story p,.deal { animation:appear .75s cubic-bezier(.22,.75,.35,1) both }
+}
 .reference {display:block;margin-top:.9rem;text-decoration:underline;font-size:.9rem}
 .villa-table {margin-top:1.5rem;width:100%;border-collapse:collapse}
 .villa-table th,.villa-table td {text-align:start;padding:.7rem .3rem;border-bottom:1px solid var(--hair)}
@@ -582,7 +596,7 @@ html:has(dialog[open]) { overflow:hidden }
         </div>
         <figure class="film">
           <div class="screen">
-            <video id="tour" controls muted playsinline webkit-playsinline loop preload="metadata" poster="./poster3d.jpg" width="1280" height="720" aria-label="جولة صامتة في التصوّر المعماري للمشروع">
+            <video id="tour" controls autoplay muted playsinline webkit-playsinline loop preload="auto" poster="./poster3d.jpg" width="1280" height="720" aria-label="جولة صامتة في التصوّر المعماري للمشروع">
               <source src="./video3d.mp4" type="video/mp4">
               <a href="./video3d.mp4">شاهد الجولة ثلاثية الأبعاد</a>
             </video>
@@ -968,6 +982,8 @@ function filmPlayer() {
   reduced.addEventListener?.('change', event => {
     if (event.matches) { auto = false; movie.pause(); }
   });
+  if (auto) start();
+  else { movie.removeAttribute('autoplay'); movie.pause(); }
   update();
 }
 
