@@ -521,6 +521,27 @@ html:has(dialog[open]) { overflow:hidden }
   .deal { order:5 }
   .numbers { order:6; margin-top:18px }
 }
+@media (max-width:560px) {
+  .deal { flex-wrap:wrap; row-gap:14px }
+}
+@media (min-width:451px) and (max-width:560px) {
+  .deal { gap:3.6vw }
+  .deal .btn { padding-inline:3.4vw; gap:8px }
+  .ask-price { padding-right:3.6vw }
+  .ask-price strong { font-size:17px }
+}
+@media (min-width:376px) and (max-width:450px) {
+  .deal { gap:3.2vw }
+  .deal .btn { padding-inline:3vw; gap:7px; font-size:13px }
+  .ask-price { padding-right:3.2vw }
+  .ask-price strong { font-size:16px }
+}
+@media (max-width:364px) {
+  .deal { gap:3vw }
+  .deal .btn { font-size:12px; padding-inline:8px; gap:5px }
+  .ask-price { padding-right:3vw }
+  .ask-price strong { font-size:14px }
+}
 @media (max-width:790px) and (prefers-reduced-motion:no-preference) {
   .address,#headline,.story p,.deal { animation:appear .75s cubic-bezier(.22,.75,.35,1) both }
 }
@@ -597,6 +618,7 @@ html:has(dialog[open]) { overflow:hidden }
         <figure class="film">
           <div class="screen">
             <video id="tour" controls autoplay muted playsinline webkit-playsinline loop preload="auto" poster="./poster3d.jpg" width="1280" height="720" aria-label="جولة صامتة في التصوّر المعماري للمشروع">
+              <source src="./video3d-m.mp4" type="video/mp4" media="(max-width:790px)">
               <source src="./video3d.mp4" type="video/mp4">
               <a href="./video3d.mp4">شاهد الجولة ثلاثية الأبعاد</a>
             </video>
@@ -894,7 +916,7 @@ function filmPlayer() {
   const scrub = one('.timeline');
   const elapsed = one('.timer time');
   const expand = one('.expand');
-  let auto = !reduced.matches && !navigator.connection?.saveData;
+  let auto = true;
   let manuallyPaused = false;
   let leaving = false;
   movie.controls = false;
@@ -941,7 +963,8 @@ function filmPlayer() {
     film.classList.add('native');
   }
   movie.addEventListener('error', fallback);
-  one('source',movie).addEventListener('error', fallback);
+  const sources = many('source',movie);
+  sources[sources.length - 1].addEventListener('error', fallback);
   if (movie.error) fallback();
   movie.addEventListener('loadeddata', () => {
     if (!film.classList.contains('native')) return;
@@ -958,7 +981,7 @@ function filmPlayer() {
       else throw Error('unavailable');
     } catch {
       movie.controls = false;
-      window.open(one('source',movie).src, '_blank', 'noopener');
+      window.open(movie.currentSrc || one('source',movie).src, '_blank', 'noopener');
     }
   });
   function inline() {
@@ -979,11 +1002,16 @@ function filmPlayer() {
     }, {threshold:.12});
     watch.observe(movie);
   } else if (auto) start();
-  reduced.addEventListener?.('change', event => {
-    if (event.matches) { auto = false; movie.pause(); }
-  });
-  if (auto) start();
-  else { movie.removeAttribute('autoplay'); movie.pause(); }
+  // start with the page; if the phone blocks it, start at the visitor's first tap anywhere
+  const idle = () => movie.paused && !movie.currentTime && !manuallyPaused;
+  const kick = event => { if (!film.contains(event.target) && idle()) start(); };
+  const taps = ['touchend','pointerup','click','keydown'];
+  taps.forEach(type => document.addEventListener(type, kick, true));
+  movie.addEventListener('playing', () => taps.forEach(type => document.removeEventListener(type, kick, true)), {once:true});
+  ['loadeddata','canplay'].forEach(type => movie.addEventListener(type, () => { if (idle()) start(); }));
+  window.addEventListener('pageshow', () => { if (idle()) start(); });
+  document.addEventListener('visibilitychange', () => { if (!document.hidden && idle()) start(); });
+  start();
   update();
 }
 
